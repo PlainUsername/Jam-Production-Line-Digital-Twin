@@ -1,0 +1,6 @@
+batch_id,jars_filling_attempted,jars_filling_accepted,jars_filling_rejected,filling_rejection_rate_pct,jars_sent_to_packaging,jars_packaged_successfully,packaging_defects,packaging_defect_rate_pct,average_fill_quantity_g,average_filling_cycle_time_s,average_packaging_cycle_time_s,filling_downtime_s,packaging_downtime_s,filling_availability_pct,packaging_availability_pct
+JAM-B001,200,196,4,2.0,196,188,8,4.08,249.97,2.41,3.21,14.42,34.54,97.1,94.8
+JAM-B002,200,192,8,4.0,192,188,4,2.08,249.9,2.38,3.19,7.0,9.87,98.55,98.41
+JAM-B003,200,158,42,21.0,158,152,6,3.8,249.65,2.54,3.21,243.33,3.56,67.63,99.3
+JAM-B004,200,197,3,1.5,197,188,9,4.57,249.77,2.4,3.42,7.34,187.05,98.49,78.27
+JAM-B005,200,146,54,27.0,146,141,5,3.42,249.14,2.56,3.38,245.56,193.37,67.54,71.82

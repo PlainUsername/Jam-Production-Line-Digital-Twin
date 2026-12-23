@@ -1,0 +1,1001 @@
+timestamp,batch_id,jar_id,filling_machine_status,target_fill_g,actual_fill_g,filling_cycle_time_s,filling_downtime_s,filling_fault,filling_quality_pass,filling_rejected,packaging_attempted,packaging_machine_status,packaging_cycle_time_s,packaging_downtime_s,packaging_fault,packaging_defect,packaged_successfully
+2026-12-23 08:00:02,JAM-B001,JAR-0001,Running,250.0,251.65,2.21,0.0,None,True,False,True,Running,2.71,0.0,None,False,True
+2026-12-23 08:00:07,JAM-B001,JAR-0002,Running,250.0,249.96,2.34,0.0,None,True,False,True,Running,3.42,0.0,None,False,True
+2026-12-23 08:00:13,JAM-B001,JAR-0003,Running,250.0,251.03,2.6,0.0,None,True,False,True,Running,3.29,0.0,None,False,True
+2026-12-23 08:00:18,JAM-B001,JAR-0004,Running,250.0,249.59,2.39,0.0,None,True,False,True,Running,3.51,0.0,None,False,True
+2026-12-23 08:00:24,JAM-B001,JAR-0005,Running,250.0,251.17,2.34,0.0,None,True,False,True,Running,3.3,0.0,None,False,True
+2026-12-23 08:00:30,JAM-B001,JAR-0006,Running,250.0,248.87,2.33,0.0,None,True,False,True,Running,3.35,0.0,None,False,True
+2026-12-23 08:00:36,JAM-B001,JAR-0007,Running,250.0,248.19,2.25,0.0,None,True,False,True,Running,3.39,0.0,None,False,True
+2026-12-23 08:00:41,JAM-B001,JAR-0008,Running,250.0,248.54,2.5,0.0,None,True,False,True,Running,3.23,0.0,None,False,True
+2026-12-23 08:00:47,JAM-B001,JAR-0009,Running,250.0,251.49,2.44,0.0,None,True,False,True,Stopped,3.36,10.08,Brief packaging interruption,False,True
+2026-12-23 08:01:03,JAM-B001,JAR-0010,Running,250.0,248.59,2.32,0.0,None,True,False,True,Running,3.57,0.0,None,False,True
+2026-12-23 08:01:09,JAM-B001,JAR-0011,Running,250.0,249.26,2.1,0.0,None,True,False,True,Running,3.35,0.0,None,False,True
+2026-12-23 08:01:14,JAM-B001,JAR-0012,Running,250.0,248.98,2.34,0.0,None,True,False,True,Running,3.15,0.0,None,False,True
+2026-12-23 08:01:20,JAM-B001,JAR-0013,Running,250.0,251.09,2.23,0.0,None,True,False,True,Running,3.37,0.0,None,False,True
+2026-12-23 08:01:25,JAM-B001,JAR-0014,Running,250.0,249.32,2.51,0.0,None,True,False,True,Running,3.03,0.0,Packaging quality defect,True,False
+2026-12-23 08:01:31,JAM-B001,JAR-0015,Running,250.0,251.07,2.18,0.0,None,True,False,True,Running,3.2,0.0,None,False,True
+2026-12-23 08:01:36,JAM-B001,JAR-0016,Running,250.0,249.78,2.52,0.0,None,True,False,True,Running,3.18,0.0,None,False,True
+2026-12-23 08:01:42,JAM-B001,JAR-0017,Running,250.0,247.81,2.16,0.0,None,True,False,True,Running,2.97,0.0,None,False,True
+2026-12-23 08:01:47,JAM-B001,JAR-0018,Running,250.0,251.62,2.34,0.0,None,True,False,True,Running,3.15,0.0,None,False,True
+2026-12-23 08:01:53,JAM-B001,JAR-0019,Running,250.0,246.2,2.55,0.0,None,True,False,True,Running,3.26,0.0,None,False,True
+2026-12-23 08:01:58,JAM-B001,JAR-0020,Running,250.0,248.84,2.41,0.0,None,True,False,True,Running,3.21,0.0,None,False,True
+2026-12-23 08:02:04,JAM-B001,JAR-0021,Running,250.0,250.39,2.22,0.0,None,True,False,True,Running,3.54,0.0,None,False,True
+2026-12-23 08:02:10,JAM-B001,JAR-0022,Running,250.0,247.38,2.66,0.0,None,True,False,True,Running,2.97,0.0,None,False,True
+2026-12-23 08:02:16,JAM-B001,JAR-0023,Running,250.0,249.51,2.51,0.0,None,True,False,True,Running,2.95,0.0,None,False,True
+2026-12-23 08:02:21,JAM-B001,JAR-0024,Running,250.0,256.41,2.76,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:02:23,JAM-B001,JAR-0025,Running,250.0,245.31,2.22,0.0,None,True,False,True,Running,3.0,0.0,None,False,True
+2026-12-23 08:02:29,JAM-B001,JAR-0026,Running,250.0,252.35,2.37,0.0,None,True,False,True,Running,3.16,0.0,None,False,True
+2026-12-23 08:02:34,JAM-B001,JAR-0027,Running,250.0,249.88,2.31,0.0,None,True,False,True,Running,3.23,0.0,None,False,True
+2026-12-23 08:02:40,JAM-B001,JAR-0028,Running,250.0,247.88,2.19,0.0,None,True,False,True,Running,3.73,0.0,None,False,True
+2026-12-23 08:02:46,JAM-B001,JAR-0029,Running,250.0,252.05,2.24,0.0,None,True,False,True,Running,3.16,0.0,None,False,True
+2026-12-23 08:02:51,JAM-B001,JAR-0030,Running,250.0,249.0,2.48,0.0,None,True,False,True,Running,2.88,0.0,None,False,True
+2026-12-23 08:02:57,JAM-B001,JAR-0031,Running,250.0,249.74,2.43,0.0,None,True,False,True,Running,3.53,0.0,None,False,True
+2026-12-23 08:03:03,JAM-B001,JAR-0032,Running,250.0,250.94,2.6,0.0,None,True,False,True,Running,3.25,0.0,None,False,True
+2026-12-23 08:03:09,JAM-B001,JAR-0033,Running,250.0,253.79,2.7,0.0,None,True,False,True,Running,3.1,0.0,None,False,True
+2026-12-23 08:03:14,JAM-B001,JAR-0034,Running,250.0,248.03,2.65,0.0,None,True,False,True,Running,3.1,0.0,None,False,True
+2026-12-23 08:03:20,JAM-B001,JAR-0035,Running,250.0,253.1,2.46,0.0,None,True,False,True,Running,3.36,0.0,None,False,True
+2026-12-23 08:03:26,JAM-B001,JAR-0036,Running,250.0,247.32,2.25,0.0,None,True,False,True,Running,3.12,0.0,None,False,True
+2026-12-23 08:03:31,JAM-B001,JAR-0037,Running,250.0,248.93,2.41,0.0,None,True,False,True,Running,3.45,0.0,None,False,True
+2026-12-23 08:03:37,JAM-B001,JAR-0038,Running,250.0,248.47,2.37,0.0,None,True,False,True,Running,3.26,0.0,None,False,True
+2026-12-23 08:03:43,JAM-B001,JAR-0039,Running,250.0,250.5,2.42,0.0,None,True,False,True,Running,3.67,0.0,None,False,True
+2026-12-23 08:03:48,JAM-B001,JAR-0040,Running,250.0,248.7,2.14,0.0,None,True,False,True,Running,3.5,0.0,None,False,True
+2026-12-23 08:03:54,JAM-B001,JAR-0041,Running,250.0,249.64,2.01,0.0,None,True,False,True,Running,3.07,0.0,None,False,True
+2026-12-23 08:03:59,JAM-B001,JAR-0042,Running,250.0,246.13,2.38,0.0,None,True,False,True,Running,3.73,0.0,None,False,True
+2026-12-23 08:04:06,JAM-B001,JAR-0043,Running,250.0,256.39,2.73,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:04:08,JAM-B001,JAR-0044,Running,250.0,250.75,2.33,0.0,None,True,False,True,Running,2.95,0.0,None,False,True
+2026-12-23 08:04:14,JAM-B001,JAR-0045,Running,250.0,249.17,2.48,0.0,None,True,False,True,Running,2.86,0.0,Packaging quality defect,True,False
+2026-12-23 08:04:19,JAM-B001,JAR-0046,Running,250.0,248.78,2.44,0.0,None,True,False,True,Running,3.45,0.0,None,False,True
+2026-12-23 08:04:25,JAM-B001,JAR-0047,Running,250.0,250.0,2.41,0.0,None,True,False,True,Running,3.28,0.0,None,False,True
+2026-12-23 08:04:31,JAM-B001,JAR-0048,Running,250.0,253.46,2.78,0.0,None,True,False,True,Running,3.01,0.0,None,False,True
+2026-12-23 08:04:36,JAM-B001,JAR-0049,Running,250.0,252.62,2.2,0.0,None,True,False,True,Running,3.32,0.0,None,False,True
+2026-12-23 08:04:42,JAM-B001,JAR-0050,Running,250.0,247.56,2.48,0.0,None,True,False,True,Running,3.27,0.0,None,False,True
+2026-12-23 08:04:48,JAM-B001,JAR-0051,Running,250.0,249.45,2.38,0.0,None,True,False,True,Running,3.57,0.0,None,False,True
+2026-12-23 08:04:54,JAM-B001,JAR-0052,Running,250.0,250.65,2.43,0.0,None,True,False,True,Running,2.76,0.0,None,False,True
+2026-12-23 08:04:58,JAM-B001,JAR-0053,Running,250.0,251.9,2.12,0.0,None,True,False,True,Running,3.18,0.0,None,False,True
+2026-12-23 08:05:04,JAM-B001,JAR-0054,Running,250.0,251.28,2.63,0.0,None,True,False,True,Running,3.49,0.0,None,False,True
+2026-12-23 08:05:10,JAM-B001,JAR-0055,Running,250.0,251.82,2.48,0.0,None,True,False,True,Running,3.22,0.0,None,False,True
+2026-12-23 08:05:16,JAM-B001,JAR-0056,Running,250.0,251.72,2.19,0.0,None,True,False,True,Running,3.22,0.0,None,False,True
+2026-12-23 08:05:22,JAM-B001,JAR-0057,Running,250.0,251.61,2.73,0.0,None,True,False,True,Running,3.18,0.0,None,False,True
+2026-12-23 08:05:27,JAM-B001,JAR-0058,Running,250.0,251.4,2.67,0.0,None,True,False,True,Running,2.95,0.0,None,False,True
+2026-12-23 08:05:33,JAM-B001,JAR-0059,Running,250.0,250.69,2.28,0.0,None,True,False,True,Running,3.35,0.0,None,False,True
+2026-12-23 08:05:38,JAM-B001,JAR-0060,Running,250.0,250.91,2.41,0.0,None,True,False,True,Running,2.68,0.0,None,False,True
+2026-12-23 08:05:43,JAM-B001,JAR-0061,Running,250.0,253.25,2.12,0.0,None,True,False,True,Running,3.41,0.0,None,False,True
+2026-12-23 08:05:49,JAM-B001,JAR-0062,Running,250.0,250.51,2.59,0.0,None,True,False,True,Running,3.27,0.0,None,False,True
+2026-12-23 08:05:55,JAM-B001,JAR-0063,Running,250.0,250.84,2.37,0.0,None,True,False,True,Running,2.94,0.0,None,False,True
+2026-12-23 08:06:00,JAM-B001,JAR-0064,Running,250.0,248.19,2.27,0.0,None,True,False,True,Running,3.41,0.0,None,False,True
+2026-12-23 08:06:06,JAM-B001,JAR-0065,Running,250.0,251.85,2.55,0.0,None,True,False,True,Running,3.78,0.0,None,False,True
+2026-12-23 08:06:13,JAM-B001,JAR-0066,Running,250.0,248.99,2.69,0.0,None,True,False,True,Stopped,2.8,7.09,Brief packaging interruption,False,True
+2026-12-23 08:06:25,JAM-B001,JAR-0067,Running,250.0,250.97,2.26,0.0,None,True,False,True,Running,3.27,0.0,None,False,True
+2026-12-23 08:06:30,JAM-B001,JAR-0068,Running,250.0,248.96,2.41,0.0,None,True,False,True,Running,3.38,0.0,None,False,True
+2026-12-23 08:06:36,JAM-B001,JAR-0069,Running,250.0,251.67,2.42,0.0,None,True,False,True,Running,3.33,0.0,None,False,True
+2026-12-23 08:06:42,JAM-B001,JAR-0070,Running,250.0,251.81,2.44,0.0,None,True,False,True,Running,3.33,0.0,None,False,True
+2026-12-23 08:06:51,JAM-B001,JAR-0071,Stopped,250.0,247.15,2.04,3.36,Brief filling interruption,True,False,True,Running,2.62,0.0,None,False,True
+2026-12-23 08:06:56,JAM-B001,JAR-0072,Running,250.0,250.44,2.35,0.0,None,True,False,True,Running,3.53,0.0,None,False,True
+2026-12-23 08:07:02,JAM-B001,JAR-0073,Running,250.0,250.2,2.64,0.0,None,True,False,True,Running,3.05,0.0,None,False,True
+2026-12-23 08:07:07,JAM-B001,JAR-0074,Running,250.0,251.77,2.34,0.0,None,True,False,True,Running,2.85,0.0,None,False,True
+2026-12-23 08:07:13,JAM-B001,JAR-0075,Running,250.0,249.71,2.49,0.0,None,True,False,True,Running,3.43,0.0,None,False,True
+2026-12-23 08:07:18,JAM-B001,JAR-0076,Running,250.0,248.56,2.21,0.0,None,True,False,True,Running,3.15,0.0,None,False,True
+2026-12-23 08:07:24,JAM-B001,JAR-0077,Running,250.0,249.25,2.64,0.0,None,True,False,True,Running,3.47,0.0,None,False,True
+2026-12-23 08:07:30,JAM-B001,JAR-0078,Running,250.0,249.71,2.47,0.0,None,True,False,True,Running,3.69,0.0,None,False,True
+2026-12-23 08:07:36,JAM-B001,JAR-0079,Running,250.0,252.37,2.43,0.0,None,True,False,True,Running,3.28,0.0,None,False,True
+2026-12-23 08:07:42,JAM-B001,JAR-0080,Running,250.0,246.5,2.25,0.0,None,True,False,True,Running,2.92,0.0,None,False,True
+2026-12-23 08:07:47,JAM-B001,JAR-0081,Running,250.0,252.43,2.75,0.0,None,True,False,True,Running,3.29,0.0,None,False,True
+2026-12-23 08:07:53,JAM-B001,JAR-0082,Running,250.0,251.36,2.43,0.0,None,True,False,True,Running,3.47,0.0,None,False,True
+2026-12-23 08:07:59,JAM-B001,JAR-0083,Running,250.0,250.49,2.87,0.0,None,True,False,True,Running,3.22,0.0,None,False,True
+2026-12-23 08:08:05,JAM-B001,JAR-0084,Running,250.0,248.29,2.37,0.0,None,True,False,True,Running,2.99,0.0,None,False,True
+2026-12-23 08:08:10,JAM-B001,JAR-0085,Running,250.0,252.39,2.52,0.0,None,True,False,True,Running,3.13,0.0,None,False,True
+2026-12-23 08:08:16,JAM-B001,JAR-0086,Running,250.0,245.97,2.57,0.0,None,True,False,True,Stopped,2.83,10.44,Brief packaging interruption,False,True
+2026-12-23 08:08:32,JAM-B001,JAR-0087,Running,250.0,246.69,2.27,0.0,None,True,False,True,Running,3.06,0.0,None,False,True
+2026-12-23 08:08:37,JAM-B001,JAR-0088,Running,250.0,251.02,2.3,0.0,None,True,False,True,Running,3.13,0.0,None,False,True
+2026-12-23 08:08:47,JAM-B001,JAR-0089,Stopped,250.0,251.47,2.46,4.46,Brief filling interruption,True,False,True,Running,3.42,0.0,None,False,True
+2026-12-23 08:08:53,JAM-B001,JAR-0090,Running,250.0,252.94,2.24,0.0,None,True,False,True,Running,3.55,0.0,None,False,True
+2026-12-23 08:08:59,JAM-B001,JAR-0091,Running,250.0,250.57,2.42,0.0,None,True,False,True,Running,3.11,0.0,None,False,True
+2026-12-23 08:09:04,JAM-B001,JAR-0092,Running,250.0,246.56,2.48,0.0,None,True,False,True,Running,3.07,0.0,None,False,True
+2026-12-23 08:09:10,JAM-B001,JAR-0093,Running,250.0,246.29,2.26,0.0,None,True,False,True,Running,3.26,0.0,None,False,True
+2026-12-23 08:09:15,JAM-B001,JAR-0094,Running,250.0,250.45,2.37,0.0,None,True,False,True,Running,3.38,0.0,None,False,True
+2026-12-23 08:09:21,JAM-B001,JAR-0095,Running,250.0,250.65,2.5,0.0,None,True,False,True,Running,3.18,0.0,None,False,True
+2026-12-23 08:09:26,JAM-B001,JAR-0096,Running,250.0,247.26,2.21,0.0,None,True,False,True,Running,3.07,0.0,None,False,True
+2026-12-23 08:09:32,JAM-B001,JAR-0097,Running,250.0,250.11,2.46,0.0,None,True,False,True,Running,3.43,0.0,None,False,True
+2026-12-23 08:09:38,JAM-B001,JAR-0098,Running,250.0,251.21,2.28,0.0,None,True,False,True,Running,2.84,0.0,Packaging quality defect,True,False
+2026-12-23 08:09:43,JAM-B001,JAR-0099,Running,250.0,250.42,2.24,0.0,None,True,False,True,Running,3.53,0.0,None,False,True
+2026-12-23 08:09:49,JAM-B001,JAR-0100,Running,250.0,244.7,2.47,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:09:51,JAM-B001,JAR-0101,Running,250.0,247.64,2.35,0.0,None,True,False,True,Running,3.7,0.0,None,False,True
+2026-12-23 08:09:57,JAM-B001,JAR-0102,Running,250.0,253.54,2.44,0.0,None,True,False,True,Running,3.26,0.0,None,False,True
+2026-12-23 08:10:03,JAM-B001,JAR-0103,Running,250.0,246.37,2.32,0.0,None,True,False,True,Running,3.09,0.0,None,False,True
+2026-12-23 08:10:08,JAM-B001,JAR-0104,Running,250.0,246.1,2.44,0.0,None,True,False,True,Running,3.06,0.0,None,False,True
+2026-12-23 08:10:14,JAM-B001,JAR-0105,Running,250.0,251.19,2.29,0.0,None,True,False,True,Running,3.31,0.0,None,False,True
+2026-12-23 08:10:19,JAM-B001,JAR-0106,Running,250.0,250.52,2.21,0.0,None,True,False,True,Running,3.31,0.0,None,False,True
+2026-12-23 08:10:25,JAM-B001,JAR-0107,Running,250.0,250.53,2.53,0.0,None,True,False,True,Running,3.56,0.0,None,False,True
+2026-12-23 08:10:38,JAM-B001,JAR-0108,Stopped,250.0,251.04,2.29,6.6,Brief filling interruption,True,False,True,Running,3.1,0.0,None,False,True
+2026-12-23 08:10:43,JAM-B001,JAR-0109,Running,250.0,253.54,1.97,0.0,None,True,False,True,Running,3.1,0.0,None,False,True
+2026-12-23 08:10:48,JAM-B001,JAR-0110,Running,250.0,249.58,2.35,0.0,None,True,False,True,Running,3.34,0.0,None,False,True
+2026-12-23 08:10:54,JAM-B001,JAR-0111,Running,250.0,254.52,2.53,0.0,None,True,False,True,Running,3.12,0.0,None,False,True
+2026-12-23 08:10:59,JAM-B001,JAR-0112,Running,250.0,250.36,2.09,0.0,None,True,False,True,Running,3.66,0.0,None,False,True
+2026-12-23 08:11:05,JAM-B001,JAR-0113,Running,250.0,251.29,2.2,0.0,None,True,False,True,Running,2.98,0.0,None,False,True
+2026-12-23 08:11:10,JAM-B001,JAR-0114,Running,250.0,246.28,2.34,0.0,None,True,False,True,Running,2.97,0.0,None,False,True
+2026-12-23 08:11:15,JAM-B001,JAR-0115,Running,250.0,246.45,2.09,0.0,None,True,False,True,Running,3.07,0.0,None,False,True
+2026-12-23 08:11:21,JAM-B001,JAR-0116,Running,250.0,248.43,2.45,0.0,None,True,False,True,Running,3.41,0.0,None,False,True
+2026-12-23 08:11:27,JAM-B001,JAR-0117,Running,250.0,250.92,2.47,0.0,None,True,False,True,Running,3.16,0.0,None,False,True
+2026-12-23 08:11:33,JAM-B001,JAR-0118,Running,250.0,248.85,2.63,0.0,None,True,False,True,Running,3.07,0.0,None,False,True
+2026-12-23 08:11:38,JAM-B001,JAR-0119,Running,250.0,253.3,2.54,0.0,None,True,False,True,Running,3.09,0.0,None,False,True
+2026-12-23 08:11:44,JAM-B001,JAR-0120,Running,250.0,245.05,2.57,0.0,None,True,False,True,Running,3.0,0.0,None,False,True
+2026-12-23 08:11:49,JAM-B001,JAR-0121,Running,250.0,249.56,2.24,0.0,None,True,False,True,Running,3.14,0.0,None,False,True
+2026-12-23 08:11:55,JAM-B001,JAR-0122,Running,250.0,247.85,2.59,0.0,None,True,False,True,Running,3.34,0.0,None,False,True
+2026-12-23 08:12:01,JAM-B001,JAR-0123,Running,250.0,251.54,2.4,0.0,None,True,False,True,Running,3.2,0.0,None,False,True
+2026-12-23 08:12:06,JAM-B001,JAR-0124,Running,250.0,251.51,2.12,0.0,None,True,False,True,Running,2.94,0.0,None,False,True
+2026-12-23 08:12:11,JAM-B001,JAR-0125,Running,250.0,246.71,1.99,0.0,None,True,False,True,Running,3.57,0.0,None,False,True
+2026-12-23 08:12:17,JAM-B001,JAR-0126,Running,250.0,247.54,2.19,0.0,None,True,False,True,Running,3.21,0.0,None,False,True
+2026-12-23 08:12:22,JAM-B001,JAR-0127,Running,250.0,250.35,2.45,0.0,None,True,False,True,Running,3.4,0.0,None,False,True
+2026-12-23 08:12:28,JAM-B001,JAR-0128,Running,250.0,252.61,2.58,0.0,None,True,False,True,Running,2.74,0.0,Packaging quality defect,True,False
+2026-12-23 08:12:34,JAM-B001,JAR-0129,Running,250.0,251.14,2.72,0.0,None,True,False,True,Running,2.98,0.0,None,False,True
+2026-12-23 08:12:39,JAM-B001,JAR-0130,Running,250.0,254.51,2.22,0.0,None,True,False,True,Running,3.48,0.0,None,False,True
+2026-12-23 08:12:45,JAM-B001,JAR-0131,Running,250.0,250.97,2.52,0.0,None,True,False,True,Running,3.36,0.0,None,False,True
+2026-12-23 08:12:51,JAM-B001,JAR-0132,Running,250.0,246.08,2.46,0.0,None,True,False,True,Running,3.06,0.0,None,False,True
+2026-12-23 08:12:56,JAM-B001,JAR-0133,Running,250.0,252.99,2.71,0.0,None,True,False,True,Running,3.54,0.0,None,False,True
+2026-12-23 08:13:02,JAM-B001,JAR-0134,Running,250.0,250.87,2.2,0.0,None,True,False,True,Running,2.87,0.0,Packaging quality defect,True,False
+2026-12-23 08:13:08,JAM-B001,JAR-0135,Running,250.0,251.97,2.72,0.0,None,True,False,True,Running,3.26,0.0,None,False,True
+2026-12-23 08:13:13,JAM-B001,JAR-0136,Running,250.0,249.67,2.21,0.0,None,True,False,True,Running,2.89,0.0,None,False,True
+2026-12-23 08:13:18,JAM-B001,JAR-0137,Running,250.0,249.73,2.08,0.0,None,True,False,True,Running,3.46,0.0,None,False,True
+2026-12-23 08:13:24,JAM-B001,JAR-0138,Running,250.0,247.62,2.25,0.0,None,True,False,True,Running,3.29,0.0,None,False,True
+2026-12-23 08:13:30,JAM-B001,JAR-0139,Running,250.0,247.26,2.38,0.0,None,True,False,True,Running,3.25,0.0,Packaging quality defect,True,False
+2026-12-23 08:13:35,JAM-B001,JAR-0140,Running,250.0,248.89,2.45,0.0,None,True,False,True,Running,3.28,0.0,None,False,True
+2026-12-23 08:13:41,JAM-B001,JAR-0141,Running,250.0,247.49,2.45,0.0,None,True,False,True,Running,3.56,0.0,None,False,True
+2026-12-23 08:13:47,JAM-B001,JAR-0142,Running,250.0,245.34,2.19,0.0,None,True,False,True,Running,3.21,0.0,None,False,True
+2026-12-23 08:13:53,JAM-B001,JAR-0143,Running,250.0,244.12,2.62,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:13:55,JAM-B001,JAR-0144,Running,250.0,247.52,2.68,0.0,None,True,False,True,Running,3.01,0.0,None,False,True
+2026-12-23 08:14:01,JAM-B001,JAR-0145,Running,250.0,254.04,2.66,0.0,None,True,False,True,Running,3.68,0.0,None,False,True
+2026-12-23 08:14:07,JAM-B001,JAR-0146,Running,250.0,250.29,2.38,0.0,None,True,False,True,Running,3.99,0.0,None,False,True
+2026-12-23 08:14:14,JAM-B001,JAR-0147,Running,250.0,249.2,2.57,0.0,None,True,False,True,Running,3.43,0.0,None,False,True
+2026-12-23 08:14:19,JAM-B001,JAR-0148,Running,250.0,250.74,2.4,0.0,None,True,False,True,Running,2.72,0.0,None,False,True
+2026-12-23 08:14:24,JAM-B001,JAR-0149,Running,250.0,249.87,2.14,0.0,None,True,False,True,Running,3.03,0.0,None,False,True
+2026-12-23 08:14:30,JAM-B001,JAR-0150,Running,250.0,248.71,2.33,0.0,None,True,False,True,Running,3.27,0.0,None,False,True
+2026-12-23 08:14:35,JAM-B001,JAR-0151,Running,250.0,245.84,2.41,0.0,None,True,False,True,Running,3.2,0.0,None,False,True
+2026-12-23 08:14:41,JAM-B001,JAR-0152,Running,250.0,250.5,2.39,0.0,None,True,False,True,Running,2.92,0.0,None,False,True
+2026-12-23 08:14:46,JAM-B001,JAR-0153,Running,250.0,252.74,2.45,0.0,None,True,False,True,Running,2.57,0.0,None,False,True
+2026-12-23 08:14:51,JAM-B001,JAR-0154,Running,250.0,249.1,2.3,0.0,None,True,False,True,Running,3.12,0.0,None,False,True
+2026-12-23 08:14:57,JAM-B001,JAR-0155,Running,250.0,251.05,2.24,0.0,None,True,False,True,Running,3.3,0.0,None,False,True
+2026-12-23 08:15:02,JAM-B001,JAR-0156,Running,250.0,248.63,2.69,0.0,None,True,False,True,Running,3.14,0.0,None,False,True
+2026-12-23 08:15:08,JAM-B001,JAR-0157,Running,250.0,248.35,2.21,0.0,None,True,False,True,Running,3.34,0.0,None,False,True
+2026-12-23 08:15:14,JAM-B001,JAR-0158,Running,250.0,253.16,2.61,0.0,None,True,False,True,Running,3.54,0.0,None,False,True
+2026-12-23 08:15:20,JAM-B001,JAR-0159,Running,250.0,250.26,2.24,0.0,None,True,False,True,Running,3.16,0.0,None,False,True
+2026-12-23 08:15:25,JAM-B001,JAR-0160,Running,250.0,249.49,2.47,0.0,None,True,False,True,Running,3.2,0.0,None,False,True
+2026-12-23 08:15:31,JAM-B001,JAR-0161,Running,250.0,250.68,2.7,0.0,None,True,False,True,Running,2.91,0.0,None,False,True
+2026-12-23 08:15:37,JAM-B001,JAR-0162,Running,250.0,250.47,2.56,0.0,None,True,False,True,Running,3.32,0.0,None,False,True
+2026-12-23 08:15:42,JAM-B001,JAR-0163,Running,250.0,250.74,2.34,0.0,None,True,False,True,Running,3.3,0.0,None,False,True
+2026-12-23 08:15:48,JAM-B001,JAR-0164,Running,250.0,251.05,2.48,0.0,None,True,False,True,Running,3.02,0.0,None,False,True
+2026-12-23 08:15:54,JAM-B001,JAR-0165,Running,250.0,250.0,2.8,0.0,None,True,False,True,Running,3.6,0.0,None,False,True
+2026-12-23 08:16:00,JAM-B001,JAR-0166,Running,250.0,249.92,2.38,0.0,None,True,False,True,Running,3.14,0.0,None,False,True
+2026-12-23 08:16:05,JAM-B001,JAR-0167,Running,250.0,249.38,2.41,0.0,None,True,False,True,Running,3.26,0.0,None,False,True
+2026-12-23 08:16:11,JAM-B001,JAR-0168,Running,250.0,252.43,2.21,0.0,None,True,False,True,Running,2.85,0.0,None,False,True
+2026-12-23 08:16:16,JAM-B001,JAR-0169,Running,250.0,250.5,2.12,0.0,None,True,False,True,Running,3.29,0.0,None,False,True
+2026-12-23 08:16:22,JAM-B001,JAR-0170,Running,250.0,249.33,2.46,0.0,None,True,False,True,Running,3.42,0.0,None,False,True
+2026-12-23 08:16:28,JAM-B001,JAR-0171,Running,250.0,249.76,2.64,0.0,None,True,False,True,Running,3.39,0.0,None,False,True
+2026-12-23 08:16:34,JAM-B001,JAR-0172,Running,250.0,249.87,2.55,0.0,None,True,False,True,Running,3.1,0.0,None,False,True
+2026-12-23 08:16:39,JAM-B001,JAR-0173,Running,250.0,251.47,2.46,0.0,None,True,False,True,Running,3.39,0.0,Packaging quality defect,True,False
+2026-12-23 08:16:45,JAM-B001,JAR-0174,Running,250.0,248.9,2.66,0.0,None,True,False,True,Running,2.94,0.0,None,False,True
+2026-12-23 08:16:50,JAM-B001,JAR-0175,Running,250.0,249.26,2.35,0.0,None,True,False,True,Running,3.28,0.0,None,False,True
+2026-12-23 08:16:56,JAM-B001,JAR-0176,Running,250.0,245.36,2.51,0.0,None,True,False,True,Running,2.65,0.0,None,False,True
+2026-12-23 08:17:01,JAM-B001,JAR-0177,Running,250.0,252.61,2.59,0.0,None,True,False,True,Running,3.07,0.0,Packaging quality defect,True,False
+2026-12-23 08:17:07,JAM-B001,JAR-0178,Running,250.0,252.17,2.4,0.0,None,True,False,True,Running,3.4,0.0,None,False,True
+2026-12-23 08:17:13,JAM-B001,JAR-0179,Running,250.0,251.54,2.58,0.0,None,True,False,True,Running,3.01,0.0,None,False,True
+2026-12-23 08:17:18,JAM-B001,JAR-0180,Running,250.0,247.9,2.5,0.0,None,True,False,True,Running,2.89,0.0,None,False,True
+2026-12-23 08:17:24,JAM-B001,JAR-0181,Running,250.0,246.97,2.84,0.0,None,True,False,True,Running,3.24,0.0,None,False,True
+2026-12-23 08:17:30,JAM-B001,JAR-0182,Running,250.0,249.66,2.48,0.0,None,True,False,True,Running,3.09,0.0,None,False,True
+2026-12-23 08:17:35,JAM-B001,JAR-0183,Running,250.0,247.64,2.39,0.0,None,True,False,True,Running,3.56,0.0,None,False,True
+2026-12-23 08:17:41,JAM-B001,JAR-0184,Running,250.0,249.5,2.2,0.0,None,True,False,True,Running,2.97,0.0,None,False,True
+2026-12-23 08:17:47,JAM-B001,JAR-0185,Running,250.0,248.71,2.91,0.0,None,True,False,True,Running,3.26,0.0,None,False,True
+2026-12-23 08:17:53,JAM-B001,JAR-0186,Running,250.0,250.24,2.41,0.0,None,True,False,True,Running,2.85,0.0,None,False,True
+2026-12-23 08:17:58,JAM-B001,JAR-0187,Running,250.0,248.69,2.35,0.0,None,True,False,True,Running,3.4,0.0,None,False,True
+2026-12-23 08:18:04,JAM-B001,JAR-0188,Running,250.0,253.47,2.62,0.0,None,True,False,True,Running,3.44,0.0,None,False,True
+2026-12-23 08:18:10,JAM-B001,JAR-0189,Running,250.0,251.32,2.51,0.0,None,True,False,True,Running,2.93,0.0,None,False,True
+2026-12-23 08:18:15,JAM-B001,JAR-0190,Running,250.0,252.87,2.26,0.0,None,True,False,True,Running,3.57,0.0,None,False,True
+2026-12-23 08:18:21,JAM-B001,JAR-0191,Running,250.0,250.22,2.36,0.0,None,True,False,True,Running,3.48,0.0,None,False,True
+2026-12-23 08:18:27,JAM-B001,JAR-0192,Running,250.0,250.99,2.22,0.0,None,True,False,True,Stopped,3.14,6.93,Brief packaging interruption,False,True
+2026-12-23 08:18:39,JAM-B001,JAR-0193,Running,250.0,249.78,2.72,0.0,None,True,False,True,Running,2.68,0.0,None,False,True
+2026-12-23 08:18:44,JAM-B001,JAR-0194,Running,250.0,253.04,2.28,0.0,None,True,False,True,Running,3.52,0.0,None,False,True
+2026-12-23 08:18:50,JAM-B001,JAR-0195,Running,250.0,250.01,2.38,0.0,None,True,False,True,Running,2.62,0.0,None,False,True
+2026-12-23 08:18:55,JAM-B001,JAR-0196,Running,250.0,251.52,2.4,0.0,None,True,False,True,Running,3.1,0.0,None,False,True
+2026-12-23 08:19:01,JAM-B001,JAR-0197,Running,250.0,252.12,2.43,0.0,None,True,False,True,Running,3.06,0.0,None,False,True
+2026-12-23 08:19:06,JAM-B001,JAR-0198,Running,250.0,253.24,2.4,0.0,None,True,False,True,Running,2.85,0.0,None,False,True
+2026-12-23 08:19:12,JAM-B001,JAR-0199,Running,250.0,246.68,2.35,0.0,None,True,False,True,Running,2.98,0.0,None,False,True
+2026-12-23 08:19:17,JAM-B001,JAR-0200,Running,250.0,249.2,2.33,0.0,None,True,False,True,Running,2.72,0.0,None,False,True
+2026-12-23 08:19:22,JAM-B002,JAR-0201,Running,250.0,246.48,2.38,0.0,None,True,False,True,Running,3.24,0.0,None,False,True
+2026-12-23 08:19:27,JAM-B002,JAR-0202,Running,250.0,251.88,2.16,0.0,None,True,False,True,Running,3.36,0.0,Packaging quality defect,True,False
+2026-12-23 08:19:33,JAM-B002,JAR-0203,Running,250.0,250.8,2.34,0.0,None,True,False,True,Running,3.16,0.0,None,False,True
+2026-12-23 08:19:39,JAM-B002,JAR-0204,Running,250.0,251.65,2.35,0.0,None,True,False,True,Running,3.69,0.0,None,False,True
+2026-12-23 08:19:45,JAM-B002,JAR-0205,Running,250.0,247.67,2.67,0.0,None,True,False,True,Running,3.08,0.0,None,False,True
+2026-12-23 08:19:50,JAM-B002,JAR-0206,Running,250.0,248.52,2.28,0.0,None,True,False,True,Running,2.98,0.0,None,False,True
+2026-12-23 08:19:56,JAM-B002,JAR-0207,Running,250.0,248.92,2.56,0.0,None,True,False,True,Running,3.02,0.0,None,False,True
+2026-12-23 08:20:01,JAM-B002,JAR-0208,Running,250.0,245.05,2.07,0.0,None,True,False,True,Running,3.53,0.0,None,False,True
+2026-12-23 08:20:07,JAM-B002,JAR-0209,Running,250.0,251.72,2.47,0.0,None,True,False,True,Running,3.33,0.0,None,False,True
+2026-12-23 08:20:13,JAM-B002,JAR-0210,Running,250.0,251.25,2.5,0.0,None,True,False,True,Running,2.92,0.0,None,False,True
+2026-12-23 08:20:18,JAM-B002,JAR-0211,Running,250.0,250.19,1.99,0.0,None,True,False,True,Running,3.0,0.0,None,False,True
+2026-12-23 08:20:23,JAM-B002,JAR-0212,Running,250.0,253.41,2.51,0.0,None,True,False,True,Running,2.95,0.0,None,False,True
+2026-12-23 08:20:29,JAM-B002,JAR-0213,Running,250.0,250.15,2.59,0.0,None,True,False,True,Running,2.75,0.0,None,False,True
+2026-12-23 08:20:34,JAM-B002,JAR-0214,Running,250.0,253.34,2.57,0.0,None,True,False,True,Running,3.28,0.0,None,False,True
+2026-12-23 08:20:40,JAM-B002,JAR-0215,Running,250.0,249.92,2.54,0.0,None,True,False,True,Running,3.08,0.0,None,False,True
+2026-12-23 08:20:45,JAM-B002,JAR-0216,Running,250.0,249.02,2.54,0.0,None,True,False,True,Running,3.17,0.0,None,False,True
+2026-12-23 08:20:51,JAM-B002,JAR-0217,Running,250.0,251.31,2.52,0.0,None,True,False,True,Running,3.56,0.0,None,False,True
+2026-12-23 08:20:57,JAM-B002,JAR-0218,Running,250.0,250.05,2.29,0.0,None,True,False,True,Running,3.61,0.0,None,False,True
+2026-12-23 08:21:03,JAM-B002,JAR-0219,Running,250.0,245.22,2.61,0.0,None,True,False,True,Running,3.4,0.0,Packaging quality defect,True,False
+2026-12-23 08:21:09,JAM-B002,JAR-0220,Running,250.0,249.95,2.16,0.0,None,True,False,True,Running,3.41,0.0,None,False,True
+2026-12-23 08:21:15,JAM-B002,JAR-0221,Running,250.0,245.32,2.33,0.0,None,True,False,True,Running,3.41,0.0,None,False,True
+2026-12-23 08:21:20,JAM-B002,JAR-0222,Running,250.0,247.88,2.19,0.0,None,True,False,True,Running,2.68,0.0,None,False,True
+2026-12-23 08:21:25,JAM-B002,JAR-0223,Running,250.0,244.54,2.35,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:21:28,JAM-B002,JAR-0224,Running,250.0,243.89,2.62,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:21:30,JAM-B002,JAR-0225,Running,250.0,251.77,2.19,0.0,None,True,False,True,Running,3.3,0.0,None,False,True
+2026-12-23 08:21:36,JAM-B002,JAR-0226,Running,250.0,250.83,2.36,0.0,None,True,False,True,Running,3.5,0.0,None,False,True
+2026-12-23 08:21:42,JAM-B002,JAR-0227,Running,250.0,246.56,2.4,0.0,None,True,False,True,Running,3.44,0.0,None,False,True
+2026-12-23 08:21:47,JAM-B002,JAR-0228,Running,250.0,251.63,2.38,0.0,None,True,False,True,Running,2.93,0.0,None,False,True
+2026-12-23 08:21:53,JAM-B002,JAR-0229,Running,250.0,254.09,2.47,0.0,None,True,False,True,Running,3.36,0.0,None,False,True
+2026-12-23 08:21:58,JAM-B002,JAR-0230,Running,250.0,250.94,2.26,0.0,None,True,False,True,Running,3.07,0.0,None,False,True
+2026-12-23 08:22:04,JAM-B002,JAR-0231,Running,250.0,248.39,2.46,0.0,None,True,False,True,Running,3.17,0.0,None,False,True
+2026-12-23 08:22:09,JAM-B002,JAR-0232,Running,250.0,250.78,2.17,0.0,None,True,False,True,Running,3.32,0.0,None,False,True
+2026-12-23 08:22:15,JAM-B002,JAR-0233,Running,250.0,249.44,2.33,0.0,None,True,False,True,Running,3.43,0.0,None,False,True
+2026-12-23 08:22:21,JAM-B002,JAR-0234,Running,250.0,250.83,2.33,0.0,None,True,False,True,Running,3.53,0.0,None,False,True
+2026-12-23 08:22:26,JAM-B002,JAR-0235,Running,250.0,251.82,2.13,0.0,None,True,False,True,Running,2.8,0.0,None,False,True
+2026-12-23 08:22:32,JAM-B002,JAR-0236,Running,250.0,250.39,2.5,0.0,None,True,False,True,Running,3.57,0.0,None,False,True
+2026-12-23 08:22:38,JAM-B002,JAR-0237,Running,250.0,249.64,2.34,0.0,None,True,False,True,Running,3.22,0.0,None,False,True
+2026-12-23 08:22:43,JAM-B002,JAR-0238,Running,250.0,247.99,2.46,0.0,None,True,False,True,Running,3.57,0.0,None,False,True
+2026-12-23 08:22:49,JAM-B002,JAR-0239,Running,250.0,254.1,2.06,0.0,None,True,False,True,Running,3.15,0.0,None,False,True
+2026-12-23 08:22:55,JAM-B002,JAR-0240,Running,250.0,249.29,2.61,0.0,None,True,False,True,Running,3.08,0.0,None,False,True
+2026-12-23 08:23:00,JAM-B002,JAR-0241,Running,250.0,251.43,2.45,0.0,None,True,False,True,Running,3.33,0.0,None,False,True
+2026-12-23 08:23:06,JAM-B002,JAR-0242,Running,250.0,252.77,2.12,0.0,None,True,False,True,Running,2.99,0.0,None,False,True
+2026-12-23 08:23:11,JAM-B002,JAR-0243,Running,250.0,250.06,2.57,0.0,None,True,False,True,Running,3.15,0.0,None,False,True
+2026-12-23 08:23:17,JAM-B002,JAR-0244,Running,250.0,247.99,2.43,0.0,None,True,False,True,Running,3.43,0.0,None,False,True
+2026-12-23 08:23:23,JAM-B002,JAR-0245,Running,250.0,247.96,2.35,0.0,None,True,False,True,Running,2.79,0.0,None,False,True
+2026-12-23 08:23:28,JAM-B002,JAR-0246,Running,250.0,243.5,2.32,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:23:30,JAM-B002,JAR-0247,Running,250.0,248.54,2.6,0.0,None,True,False,True,Running,2.85,0.0,None,False,True
+2026-12-23 08:23:36,JAM-B002,JAR-0248,Running,250.0,255.12,2.45,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:23:38,JAM-B002,JAR-0249,Running,250.0,248.69,2.34,0.0,None,True,False,True,Running,3.33,0.0,None,False,True
+2026-12-23 08:23:44,JAM-B002,JAR-0250,Running,250.0,249.75,2.66,0.0,None,True,False,True,Running,3.22,0.0,None,False,True
+2026-12-23 08:23:50,JAM-B002,JAR-0251,Running,250.0,248.41,2.57,0.0,None,True,False,True,Running,3.31,0.0,None,False,True
+2026-12-23 08:23:55,JAM-B002,JAR-0252,Running,250.0,247.01,2.17,0.0,None,True,False,True,Running,2.76,0.0,None,False,True
+2026-12-23 08:24:00,JAM-B002,JAR-0253,Running,250.0,245.03,2.4,0.0,None,True,False,True,Running,3.16,0.0,None,False,True
+2026-12-23 08:24:06,JAM-B002,JAR-0254,Running,250.0,253.75,2.33,0.0,None,True,False,True,Running,3.34,0.0,None,False,True
+2026-12-23 08:24:12,JAM-B002,JAR-0255,Running,250.0,248.22,2.54,0.0,None,True,False,True,Running,2.86,0.0,None,False,True
+2026-12-23 08:24:17,JAM-B002,JAR-0256,Running,250.0,249.95,2.29,0.0,None,True,False,True,Running,2.93,0.0,None,False,True
+2026-12-23 08:24:22,JAM-B002,JAR-0257,Running,250.0,247.47,2.46,0.0,None,True,False,True,Running,2.9,0.0,None,False,True
+2026-12-23 08:24:28,JAM-B002,JAR-0258,Running,250.0,250.73,2.64,0.0,None,True,False,True,Running,3.32,0.0,None,False,True
+2026-12-23 08:24:34,JAM-B002,JAR-0259,Running,250.0,250.29,2.76,0.0,None,True,False,True,Running,3.34,0.0,None,False,True
+2026-12-23 08:24:39,JAM-B002,JAR-0260,Running,250.0,250.46,2.1,0.0,None,True,False,True,Running,3.53,0.0,None,False,True
+2026-12-23 08:24:45,JAM-B002,JAR-0261,Running,250.0,243.95,2.17,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:24:47,JAM-B002,JAR-0262,Running,250.0,249.07,2.37,0.0,None,True,False,True,Running,3.5,0.0,Packaging quality defect,True,False
+2026-12-23 08:24:53,JAM-B002,JAR-0263,Running,250.0,251.22,2.51,0.0,None,True,False,True,Running,3.45,0.0,None,False,True
+2026-12-23 08:24:59,JAM-B002,JAR-0264,Running,250.0,251.65,2.23,0.0,None,True,False,True,Running,2.97,0.0,None,False,True
+2026-12-23 08:25:05,JAM-B002,JAR-0265,Running,250.0,250.52,2.55,0.0,None,True,False,True,Running,3.54,0.0,None,False,True
+2026-12-23 08:25:10,JAM-B002,JAR-0266,Running,250.0,251.21,2.26,0.0,None,True,False,True,Running,2.81,0.0,None,False,True
+2026-12-23 08:25:15,JAM-B002,JAR-0267,Running,250.0,246.97,2.33,0.0,None,True,False,True,Running,3.02,0.0,None,False,True
+2026-12-23 08:25:21,JAM-B002,JAR-0268,Running,250.0,249.14,2.37,0.0,None,True,False,True,Running,3.0,0.0,None,False,True
+2026-12-23 08:25:26,JAM-B002,JAR-0269,Running,250.0,247.44,2.29,0.0,None,True,False,True,Running,3.38,0.0,None,False,True
+2026-12-23 08:25:32,JAM-B002,JAR-0270,Running,250.0,250.75,2.36,0.0,None,True,False,True,Running,2.84,0.0,None,False,True
+2026-12-23 08:25:44,JAM-B002,JAR-0271,Stopped,250.0,250.76,2.0,7.0,Brief filling interruption,True,False,True,Running,3.16,0.0,None,False,True
+2026-12-23 08:25:49,JAM-B002,JAR-0272,Running,250.0,246.43,2.38,0.0,None,True,False,True,Running,3.44,0.0,None,False,True
+2026-12-23 08:25:55,JAM-B002,JAR-0273,Running,250.0,246.9,2.15,0.0,None,True,False,True,Running,3.02,0.0,None,False,True
+2026-12-23 08:26:00,JAM-B002,JAR-0274,Running,250.0,250.52,2.46,0.0,None,True,False,True,Running,2.93,0.0,None,False,True
+2026-12-23 08:26:06,JAM-B002,JAR-0275,Running,250.0,246.87,2.63,0.0,None,True,False,True,Running,3.54,0.0,None,False,True
+2026-12-23 08:26:12,JAM-B002,JAR-0276,Running,250.0,249.16,2.36,0.0,None,True,False,True,Running,3.14,0.0,None,False,True
+2026-12-23 08:26:17,JAM-B002,JAR-0277,Running,250.0,251.17,2.28,0.0,None,True,False,True,Running,2.76,0.0,None,False,True
+2026-12-23 08:26:22,JAM-B002,JAR-0278,Running,250.0,250.1,2.5,0.0,None,True,False,True,Running,3.49,0.0,None,False,True
+2026-12-23 08:26:28,JAM-B002,JAR-0279,Running,250.0,253.5,1.98,0.0,None,True,False,True,Running,3.47,0.0,None,False,True
+2026-12-23 08:26:34,JAM-B002,JAR-0280,Running,250.0,249.96,2.43,0.0,None,True,False,True,Running,3.47,0.0,None,False,True
+2026-12-23 08:26:40,JAM-B002,JAR-0281,Running,250.0,249.55,2.4,0.0,None,True,False,True,Running,3.33,0.0,None,False,True
+2026-12-23 08:26:46,JAM-B002,JAR-0282,Running,250.0,246.72,2.52,0.0,None,True,False,True,Running,3.17,0.0,None,False,True
+2026-12-23 08:26:51,JAM-B002,JAR-0283,Running,250.0,248.89,2.28,0.0,None,True,False,True,Running,3.33,0.0,None,False,True
+2026-12-23 08:26:56,JAM-B002,JAR-0284,Running,250.0,250.85,2.12,0.0,None,True,False,True,Running,3.39,0.0,None,False,True
+2026-12-23 08:27:02,JAM-B002,JAR-0285,Running,250.0,249.77,2.2,0.0,None,True,False,True,Running,3.5,0.0,None,False,True
+2026-12-23 08:27:08,JAM-B002,JAR-0286,Running,250.0,250.62,2.4,0.0,None,True,False,True,Running,3.18,0.0,None,False,True
+2026-12-23 08:27:14,JAM-B002,JAR-0287,Running,250.0,249.5,2.48,0.0,None,True,False,True,Running,3.45,0.0,None,False,True
+2026-12-23 08:27:19,JAM-B002,JAR-0288,Running,250.0,246.7,2.35,0.0,None,True,False,True,Running,3.07,0.0,None,False,True
+2026-12-23 08:27:25,JAM-B002,JAR-0289,Running,250.0,248.82,2.52,0.0,None,True,False,True,Running,3.16,0.0,None,False,True
+2026-12-23 08:27:30,JAM-B002,JAR-0290,Running,250.0,246.96,2.12,0.0,None,True,False,True,Running,3.24,0.0,None,False,True
+2026-12-23 08:27:36,JAM-B002,JAR-0291,Running,250.0,255.22,2.32,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:27:38,JAM-B002,JAR-0292,Running,250.0,247.52,2.44,0.0,None,True,False,True,Running,3.24,0.0,None,False,True
+2026-12-23 08:27:44,JAM-B002,JAR-0293,Running,250.0,249.0,2.74,0.0,None,True,False,True,Running,3.46,0.0,None,False,True
+2026-12-23 08:27:50,JAM-B002,JAR-0294,Running,250.0,251.41,1.99,0.0,None,True,False,True,Running,2.95,0.0,None,False,True
+2026-12-23 08:27:55,JAM-B002,JAR-0295,Running,250.0,251.33,2.3,0.0,None,True,False,True,Running,3.46,0.0,None,False,True
+2026-12-23 08:28:01,JAM-B002,JAR-0296,Running,250.0,252.48,2.75,0.0,None,True,False,True,Running,2.96,0.0,None,False,True
+2026-12-23 08:28:06,JAM-B002,JAR-0297,Running,250.0,249.8,2.41,0.0,None,True,False,True,Running,3.15,0.0,None,False,True
+2026-12-23 08:28:12,JAM-B002,JAR-0298,Running,250.0,246.99,2.56,0.0,None,True,False,True,Running,3.0,0.0,None,False,True
+2026-12-23 08:28:18,JAM-B002,JAR-0299,Running,250.0,251.11,2.67,0.0,None,True,False,True,Running,3.37,0.0,None,False,True
+2026-12-23 08:28:24,JAM-B002,JAR-0300,Running,250.0,248.92,2.46,0.0,None,True,False,True,Running,3.01,0.0,None,False,True
+2026-12-23 08:28:29,JAM-B002,JAR-0301,Running,250.0,252.42,2.3,0.0,None,True,False,True,Running,3.63,0.0,None,False,True
+2026-12-23 08:28:35,JAM-B002,JAR-0302,Running,250.0,247.41,2.41,0.0,None,True,False,True,Running,3.04,0.0,None,False,True
+2026-12-23 08:28:40,JAM-B002,JAR-0303,Running,250.0,247.32,2.37,0.0,None,True,False,True,Running,2.97,0.0,None,False,True
+2026-12-23 08:28:46,JAM-B002,JAR-0304,Running,250.0,249.01,2.34,0.0,None,True,False,True,Running,2.88,0.0,None,False,True
+2026-12-23 08:28:51,JAM-B002,JAR-0305,Running,250.0,247.04,2.45,0.0,None,True,False,True,Running,2.92,0.0,None,False,True
+2026-12-23 08:28:56,JAM-B002,JAR-0306,Running,250.0,244.64,2.42,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:28:59,JAM-B002,JAR-0307,Running,250.0,252.67,2.52,0.0,None,True,False,True,Running,2.8,0.0,None,False,True
+2026-12-23 08:29:04,JAM-B002,JAR-0308,Running,250.0,249.98,2.1,0.0,None,True,False,True,Running,3.12,0.0,None,False,True
+2026-12-23 08:29:09,JAM-B002,JAR-0309,Running,250.0,249.67,2.34,0.0,None,True,False,True,Running,3.09,0.0,None,False,True
+2026-12-23 08:29:15,JAM-B002,JAR-0310,Running,250.0,249.1,2.35,0.0,None,True,False,True,Running,2.72,0.0,None,False,True
+2026-12-23 08:29:20,JAM-B002,JAR-0311,Running,250.0,252.11,2.41,0.0,None,True,False,True,Running,2.71,0.0,None,False,True
+2026-12-23 08:29:25,JAM-B002,JAR-0312,Running,250.0,248.98,2.43,0.0,None,True,False,True,Running,3.43,0.0,None,False,True
+2026-12-23 08:29:30,JAM-B002,JAR-0313,Running,250.0,251.69,2.02,0.0,None,True,False,True,Running,3.36,0.0,None,False,True
+2026-12-23 08:29:36,JAM-B002,JAR-0314,Running,250.0,253.43,2.55,0.0,None,True,False,True,Running,3.14,0.0,None,False,True
+2026-12-23 08:29:42,JAM-B002,JAR-0315,Running,250.0,250.91,2.2,0.0,None,True,False,True,Running,3.22,0.0,None,False,True
+2026-12-23 08:29:48,JAM-B002,JAR-0316,Running,250.0,248.02,2.67,0.0,None,True,False,True,Running,3.2,0.0,None,False,True
+2026-12-23 08:29:53,JAM-B002,JAR-0317,Running,250.0,245.52,2.16,0.0,None,True,False,True,Running,2.92,0.0,Packaging quality defect,True,False
+2026-12-23 08:29:58,JAM-B002,JAR-0318,Running,250.0,250.51,2.28,0.0,None,True,False,True,Running,3.37,0.0,None,False,True
+2026-12-23 08:30:04,JAM-B002,JAR-0319,Running,250.0,252.3,2.37,0.0,None,True,False,True,Running,2.85,0.0,None,False,True
+2026-12-23 08:30:09,JAM-B002,JAR-0320,Running,250.0,252.25,2.65,0.0,None,True,False,True,Running,3.24,0.0,None,False,True
+2026-12-23 08:30:15,JAM-B002,JAR-0321,Running,250.0,250.52,2.33,0.0,None,True,False,True,Running,3.06,0.0,None,False,True
+2026-12-23 08:30:20,JAM-B002,JAR-0322,Running,250.0,245.98,2.21,0.0,None,True,False,True,Running,3.65,0.0,None,False,True
+2026-12-23 08:30:26,JAM-B002,JAR-0323,Running,250.0,253.13,2.53,0.0,None,True,False,True,Running,3.23,0.0,None,False,True
+2026-12-23 08:30:32,JAM-B002,JAR-0324,Running,250.0,250.44,2.21,0.0,None,True,False,True,Running,3.34,0.0,None,False,True
+2026-12-23 08:30:37,JAM-B002,JAR-0325,Running,250.0,245.26,2.2,0.0,None,True,False,True,Running,3.05,0.0,None,False,True
+2026-12-23 08:30:43,JAM-B002,JAR-0326,Running,250.0,247.63,2.32,0.0,None,True,False,True,Running,3.47,0.0,None,False,True
+2026-12-23 08:30:49,JAM-B002,JAR-0327,Running,250.0,247.45,2.51,0.0,None,True,False,True,Stopped,3.08,9.87,Brief packaging interruption,False,True
+2026-12-23 08:31:04,JAM-B002,JAR-0328,Running,250.0,251.21,2.49,0.0,None,True,False,True,Running,3.5,0.0,None,False,True
+2026-12-23 08:31:10,JAM-B002,JAR-0329,Running,250.0,249.3,2.58,0.0,None,True,False,True,Running,2.93,0.0,None,False,True
+2026-12-23 08:31:16,JAM-B002,JAR-0330,Running,250.0,249.88,2.6,0.0,None,True,False,True,Running,3.05,0.0,None,False,True
+2026-12-23 08:31:21,JAM-B002,JAR-0331,Running,250.0,246.22,2.53,0.0,None,True,False,True,Running,2.98,0.0,None,False,True
+2026-12-23 08:31:27,JAM-B002,JAR-0332,Running,250.0,249.93,2.69,0.0,None,True,False,True,Running,3.03,0.0,None,False,True
+2026-12-23 08:31:33,JAM-B002,JAR-0333,Running,250.0,247.3,2.42,0.0,None,True,False,True,Running,3.11,0.0,None,False,True
+2026-12-23 08:31:38,JAM-B002,JAR-0334,Running,250.0,248.08,2.24,0.0,None,True,False,True,Running,3.21,0.0,None,False,True
+2026-12-23 08:31:43,JAM-B002,JAR-0335,Running,250.0,250.47,2.28,0.0,None,True,False,True,Running,3.43,0.0,None,False,True
+2026-12-23 08:31:49,JAM-B002,JAR-0336,Running,250.0,250.36,2.29,0.0,None,True,False,True,Running,3.13,0.0,None,False,True
+2026-12-23 08:31:55,JAM-B002,JAR-0337,Running,250.0,250.52,2.49,0.0,None,True,False,True,Running,3.09,0.0,None,False,True
+2026-12-23 08:32:00,JAM-B002,JAR-0338,Running,250.0,250.23,2.34,0.0,None,True,False,True,Running,2.86,0.0,None,False,True
+2026-12-23 08:32:05,JAM-B002,JAR-0339,Running,250.0,253.47,2.44,0.0,None,True,False,True,Running,3.24,0.0,None,False,True
+2026-12-23 08:32:11,JAM-B002,JAR-0340,Running,250.0,248.27,2.35,0.0,None,True,False,True,Running,3.25,0.0,None,False,True
+2026-12-23 08:32:16,JAM-B002,JAR-0341,Running,250.0,250.86,2.16,0.0,None,True,False,True,Running,3.26,0.0,None,False,True
+2026-12-23 08:32:22,JAM-B002,JAR-0342,Running,250.0,250.67,2.47,0.0,None,True,False,True,Running,3.07,0.0,None,False,True
+2026-12-23 08:32:28,JAM-B002,JAR-0343,Running,250.0,250.95,2.28,0.0,None,True,False,True,Running,2.85,0.0,None,False,True
+2026-12-23 08:32:33,JAM-B002,JAR-0344,Running,250.0,252.62,2.2,0.0,None,True,False,True,Running,2.88,0.0,None,False,True
+2026-12-23 08:32:38,JAM-B002,JAR-0345,Running,250.0,253.5,2.4,0.0,None,True,False,True,Running,3.19,0.0,None,False,True
+2026-12-23 08:32:44,JAM-B002,JAR-0346,Running,250.0,250.03,2.49,0.0,None,True,False,True,Running,3.23,0.0,None,False,True
+2026-12-23 08:32:49,JAM-B002,JAR-0347,Running,250.0,251.24,2.14,0.0,None,True,False,True,Running,3.25,0.0,None,False,True
+2026-12-23 08:32:54,JAM-B002,JAR-0348,Running,250.0,251.45,2.31,0.0,None,True,False,True,Running,3.23,0.0,None,False,True
+2026-12-23 08:33:00,JAM-B002,JAR-0349,Running,250.0,247.81,2.58,0.0,None,True,False,True,Running,3.43,0.0,None,False,True
+2026-12-23 08:33:06,JAM-B002,JAR-0350,Running,250.0,246.97,2.26,0.0,None,True,False,True,Running,3.37,0.0,None,False,True
+2026-12-23 08:33:12,JAM-B002,JAR-0351,Running,250.0,251.69,2.2,0.0,None,True,False,True,Running,3.49,0.0,None,False,True
+2026-12-23 08:33:17,JAM-B002,JAR-0352,Running,250.0,251.28,2.41,0.0,None,True,False,True,Running,2.75,0.0,None,False,True
+2026-12-23 08:33:22,JAM-B002,JAR-0353,Running,250.0,253.79,2.14,0.0,None,True,False,True,Running,3.29,0.0,None,False,True
+2026-12-23 08:33:28,JAM-B002,JAR-0354,Running,250.0,249.93,2.57,0.0,None,True,False,True,Running,3.15,0.0,None,False,True
+2026-12-23 08:33:33,JAM-B002,JAR-0355,Running,250.0,249.42,2.04,0.0,None,True,False,True,Running,3.06,0.0,None,False,True
+2026-12-23 08:33:39,JAM-B002,JAR-0356,Running,250.0,245.26,2.41,0.0,None,True,False,True,Running,3.3,0.0,None,False,True
+2026-12-23 08:33:45,JAM-B002,JAR-0357,Running,250.0,252.25,2.43,0.0,None,True,False,True,Running,3.18,0.0,None,False,True
+2026-12-23 08:33:50,JAM-B002,JAR-0358,Running,250.0,250.43,2.48,0.0,None,True,False,True,Running,3.23,0.0,None,False,True
+2026-12-23 08:33:56,JAM-B002,JAR-0359,Running,250.0,251.92,2.54,0.0,None,True,False,True,Running,2.75,0.0,None,False,True
+2026-12-23 08:34:01,JAM-B002,JAR-0360,Running,250.0,248.43,2.09,0.0,None,True,False,True,Running,3.13,0.0,None,False,True
+2026-12-23 08:34:06,JAM-B002,JAR-0361,Running,250.0,248.24,2.21,0.0,None,True,False,True,Running,3.3,0.0,None,False,True
+2026-12-23 08:34:12,JAM-B002,JAR-0362,Running,250.0,251.08,2.44,0.0,None,True,False,True,Running,3.22,0.0,None,False,True
+2026-12-23 08:34:18,JAM-B002,JAR-0363,Running,250.0,251.22,2.54,0.0,None,True,False,True,Running,3.0,0.0,None,False,True
+2026-12-23 08:34:23,JAM-B002,JAR-0364,Running,250.0,254.85,2.43,0.0,None,True,False,True,Running,3.31,0.0,None,False,True
+2026-12-23 08:34:29,JAM-B002,JAR-0365,Running,250.0,249.17,2.82,0.0,None,True,False,True,Running,3.0,0.0,None,False,True
+2026-12-23 08:34:35,JAM-B002,JAR-0366,Running,250.0,250.7,2.55,0.0,None,True,False,True,Running,3.18,0.0,None,False,True
+2026-12-23 08:34:40,JAM-B002,JAR-0367,Running,250.0,248.42,2.47,0.0,None,True,False,True,Running,2.96,0.0,None,False,True
+2026-12-23 08:34:46,JAM-B002,JAR-0368,Running,250.0,249.86,2.42,0.0,None,True,False,True,Running,2.99,0.0,None,False,True
+2026-12-23 08:34:51,JAM-B002,JAR-0369,Running,250.0,250.73,2.51,0.0,None,True,False,True,Running,3.37,0.0,None,False,True
+2026-12-23 08:34:57,JAM-B002,JAR-0370,Running,250.0,252.86,2.23,0.0,None,True,False,True,Running,3.35,0.0,None,False,True
+2026-12-23 08:35:02,JAM-B002,JAR-0371,Running,250.0,248.38,2.09,0.0,None,True,False,True,Running,2.99,0.0,None,False,True
+2026-12-23 08:35:08,JAM-B002,JAR-0372,Running,250.0,250.74,2.18,0.0,None,True,False,True,Running,3.32,0.0,None,False,True
+2026-12-23 08:35:13,JAM-B002,JAR-0373,Running,250.0,254.67,2.33,0.0,None,True,False,True,Running,2.73,0.0,None,False,True
+2026-12-23 08:35:18,JAM-B002,JAR-0374,Running,250.0,249.73,2.4,0.0,None,True,False,True,Running,3.7,0.0,None,False,True
+2026-12-23 08:35:24,JAM-B002,JAR-0375,Running,250.0,247.8,2.23,0.0,None,True,False,True,Running,3.24,0.0,None,False,True
+2026-12-23 08:35:30,JAM-B002,JAR-0376,Running,250.0,249.53,2.4,0.0,None,True,False,True,Running,3.07,0.0,None,False,True
+2026-12-23 08:35:35,JAM-B002,JAR-0377,Running,250.0,252.38,2.51,0.0,None,True,False,True,Running,3.09,0.0,None,False,True
+2026-12-23 08:35:41,JAM-B002,JAR-0378,Running,250.0,251.74,2.32,0.0,None,True,False,True,Running,3.52,0.0,None,False,True
+2026-12-23 08:35:47,JAM-B002,JAR-0379,Running,250.0,250.02,2.4,0.0,None,True,False,True,Running,3.04,0.0,None,False,True
+2026-12-23 08:35:52,JAM-B002,JAR-0380,Running,250.0,250.19,2.26,0.0,None,True,False,True,Running,2.93,0.0,None,False,True
+2026-12-23 08:35:58,JAM-B002,JAR-0381,Running,250.0,254.81,2.5,0.0,None,True,False,True,Running,3.32,0.0,None,False,True
+2026-12-23 08:36:04,JAM-B002,JAR-0382,Running,250.0,247.97,2.68,0.0,None,True,False,True,Running,3.19,0.0,None,False,True
+2026-12-23 08:36:09,JAM-B002,JAR-0383,Running,250.0,252.7,2.35,0.0,None,True,False,True,Running,2.85,0.0,None,False,True
+2026-12-23 08:36:14,JAM-B002,JAR-0384,Running,250.0,246.52,2.29,0.0,None,True,False,True,Running,3.19,0.0,None,False,True
+2026-12-23 08:36:20,JAM-B002,JAR-0385,Running,250.0,251.49,2.38,0.0,None,True,False,True,Running,3.46,0.0,None,False,True
+2026-12-23 08:36:26,JAM-B002,JAR-0386,Running,250.0,252.39,2.44,0.0,None,True,False,True,Running,2.61,0.0,None,False,True
+2026-12-23 08:36:31,JAM-B002,JAR-0387,Running,250.0,251.05,2.36,0.0,None,True,False,True,Running,3.35,0.0,None,False,True
+2026-12-23 08:36:36,JAM-B002,JAR-0388,Running,250.0,250.92,2.32,0.0,None,True,False,True,Running,3.36,0.0,None,False,True
+2026-12-23 08:36:42,JAM-B002,JAR-0389,Running,250.0,247.19,1.85,0.0,None,True,False,True,Running,3.06,0.0,None,False,True
+2026-12-23 08:36:47,JAM-B002,JAR-0390,Running,250.0,252.43,2.4,0.0,None,True,False,True,Running,3.31,0.0,None,False,True
+2026-12-23 08:36:53,JAM-B002,JAR-0391,Running,250.0,252.14,2.81,0.0,None,True,False,True,Running,3.31,0.0,None,False,True
+2026-12-23 08:36:59,JAM-B002,JAR-0392,Running,250.0,252.56,2.32,0.0,None,True,False,True,Running,3.84,0.0,None,False,True
+2026-12-23 08:37:05,JAM-B002,JAR-0393,Running,250.0,248.92,2.34,0.0,None,True,False,True,Running,2.51,0.0,None,False,True
+2026-12-23 08:37:10,JAM-B002,JAR-0394,Running,250.0,254.26,2.31,0.0,None,True,False,True,Running,3.52,0.0,None,False,True
+2026-12-23 08:37:16,JAM-B002,JAR-0395,Running,250.0,253.01,2.45,0.0,None,True,False,True,Running,3.32,0.0,None,False,True
+2026-12-23 08:37:22,JAM-B002,JAR-0396,Running,250.0,254.92,2.47,0.0,None,True,False,True,Running,3.3,0.0,None,False,True
+2026-12-23 08:37:27,JAM-B002,JAR-0397,Running,250.0,244.76,2.4,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:37:29,JAM-B002,JAR-0398,Running,250.0,253.23,2.0,0.0,None,True,False,True,Running,3.45,0.0,None,False,True
+2026-12-23 08:37:35,JAM-B002,JAR-0399,Running,250.0,249.93,2.45,0.0,None,True,False,True,Running,3.22,0.0,None,False,True
+2026-12-23 08:37:41,JAM-B002,JAR-0400,Running,250.0,251.86,2.59,0.0,None,True,False,True,Running,3.15,0.0,None,False,True
+2026-12-23 08:37:54,JAM-B003,JAR-0401,Stopped,250.0,249.33,2.38,7.17,Brief filling interruption,True,False,True,Running,3.58,0.0,None,False,True
+2026-12-23 08:38:00,JAM-B003,JAR-0402,Running,250.0,249.86,2.66,0.0,None,True,False,True,Running,2.9,0.0,None,False,True
+2026-12-23 08:38:05,JAM-B003,JAR-0403,Running,250.0,254.6,2.61,0.0,None,True,False,True,Running,3.59,0.0,None,False,True
+2026-12-23 08:38:12,JAM-B003,JAR-0404,Running,250.0,259.62,2.64,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:38:14,JAM-B003,JAR-0405,Running,250.0,248.53,2.75,0.0,None,True,False,True,Running,3.4,0.0,None,False,True
+2026-12-23 08:38:20,JAM-B003,JAR-0406,Running,250.0,256.05,2.53,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:38:22,JAM-B003,JAR-0407,Running,250.0,251.92,2.11,0.0,None,True,False,True,Running,3.21,0.0,None,False,True
+2026-12-23 08:38:28,JAM-B003,JAR-0408,Running,250.0,244.18,2.69,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:38:31,JAM-B003,JAR-0409,Running,250.0,247.67,2.67,0.0,None,True,False,True,Running,3.37,0.0,None,False,True
+2026-12-23 08:38:37,JAM-B003,JAR-0410,Running,250.0,252.68,2.2,0.0,None,True,False,True,Running,3.28,0.0,None,False,True
+2026-12-23 08:38:42,JAM-B003,JAR-0411,Running,250.0,249.3,2.47,0.0,None,True,False,True,Running,3.35,0.0,None,False,True
+2026-12-23 08:38:48,JAM-B003,JAR-0412,Running,250.0,247.35,2.6,0.0,None,True,False,True,Running,3.34,0.0,None,False,True
+2026-12-23 08:38:54,JAM-B003,JAR-0413,Running,250.0,248.65,2.6,0.0,None,True,False,True,Running,3.07,0.0,None,False,True
+2026-12-23 08:39:00,JAM-B003,JAR-0414,Running,250.0,244.52,2.24,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:39:02,JAM-B003,JAR-0415,Running,250.0,247.17,2.79,0.0,None,True,False,True,Running,3.35,0.0,None,False,True
+2026-12-23 08:39:08,JAM-B003,JAR-0416,Running,250.0,255.89,2.5,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:39:11,JAM-B003,JAR-0417,Running,250.0,254.31,2.57,0.0,None,True,False,True,Running,3.06,0.0,None,False,True
+2026-12-23 08:39:16,JAM-B003,JAR-0418,Running,250.0,253.9,2.28,0.0,None,True,False,True,Running,3.23,0.0,None,False,True
+2026-12-23 08:39:22,JAM-B003,JAR-0419,Running,250.0,251.05,2.37,0.0,None,True,False,True,Running,3.17,0.0,None,False,True
+2026-12-23 08:39:27,JAM-B003,JAR-0420,Running,250.0,252.81,2.38,0.0,None,True,False,True,Running,3.85,0.0,None,False,True
+2026-12-23 08:39:34,JAM-B003,JAR-0421,Running,250.0,253.11,2.69,0.0,None,True,False,True,Running,3.1,0.0,None,False,True
+2026-12-23 08:39:39,JAM-B003,JAR-0422,Running,250.0,250.34,2.48,0.0,None,True,False,True,Running,3.05,0.0,None,False,True
+2026-12-23 08:39:45,JAM-B003,JAR-0423,Running,250.0,245.01,2.32,0.0,None,True,False,True,Running,2.9,0.0,None,False,True
+2026-12-23 08:39:50,JAM-B003,JAR-0424,Running,250.0,255.03,2.47,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:39:53,JAM-B003,JAR-0425,Running,250.0,248.25,2.55,0.0,None,True,False,True,Running,3.28,0.0,None,False,True
+2026-12-23 08:39:58,JAM-B003,JAR-0426,Running,250.0,242.28,2.56,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:40:01,JAM-B003,JAR-0427,Running,250.0,248.94,2.69,0.0,None,True,False,True,Running,2.98,0.0,None,False,True
+2026-12-23 08:40:07,JAM-B003,JAR-0428,Running,250.0,249.57,2.53,0.0,None,True,False,True,Running,3.41,0.0,None,False,True
+2026-12-23 08:40:13,JAM-B003,JAR-0429,Running,250.0,249.99,2.59,0.0,None,True,False,True,Running,3.02,0.0,None,False,True
+2026-12-23 08:40:18,JAM-B003,JAR-0430,Running,250.0,258.4,2.75,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:40:21,JAM-B003,JAR-0431,Running,250.0,247.92,2.16,0.0,None,True,False,True,Running,3.34,0.0,None,False,True
+2026-12-23 08:40:27,JAM-B003,JAR-0432,Running,250.0,254.63,2.64,0.0,None,True,False,True,Running,3.58,0.0,None,False,True
+2026-12-23 08:40:33,JAM-B003,JAR-0433,Running,250.0,247.71,2.49,0.0,None,True,False,True,Running,3.25,0.0,None,False,True
+2026-12-23 08:40:38,JAM-B003,JAR-0434,Running,250.0,250.04,2.44,0.0,None,True,False,True,Running,3.34,0.0,None,False,True
+2026-12-23 08:40:45,JAM-B003,JAR-0435,Running,250.0,249.19,2.87,0.0,None,True,False,True,Running,3.67,0.0,None,False,True
+2026-12-23 08:40:57,JAM-B003,JAR-0436,Stopped,250.0,247.94,2.74,6.12,Brief filling interruption,True,False,True,Running,3.34,0.0,None,False,True
+2026-12-23 08:41:03,JAM-B003,JAR-0437,Running,250.0,253.97,2.52,0.0,None,True,False,True,Running,2.79,0.0,None,False,True
+2026-12-23 08:41:08,JAM-B003,JAR-0438,Running,250.0,251.55,2.64,0.0,None,True,False,True,Running,3.4,0.0,None,False,True
+2026-12-23 08:41:14,JAM-B003,JAR-0439,Running,250.0,257.68,2.49,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:41:17,JAM-B003,JAR-0440,Running,250.0,243.62,2.64,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:41:19,JAM-B003,JAR-0441,Running,250.0,242.08,2.47,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:41:22,JAM-B003,JAR-0442,Running,250.0,242.02,2.48,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:41:25,JAM-B003,JAR-0443,Running,250.0,255.66,2.81,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:41:27,JAM-B003,JAR-0444,Running,250.0,255.05,2.56,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:41:30,JAM-B003,JAR-0445,Running,250.0,246.42,2.75,0.0,None,True,False,True,Running,3.31,0.0,None,False,True
+2026-12-23 08:41:36,JAM-B003,JAR-0446,Running,250.0,252.43,2.96,0.0,None,True,False,True,Running,3.25,0.0,None,False,True
+2026-12-23 08:41:42,JAM-B003,JAR-0447,Running,250.0,246.34,2.4,0.0,None,True,False,True,Running,3.54,0.0,None,False,True
+2026-12-23 08:41:48,JAM-B003,JAR-0448,Running,250.0,251.29,2.53,0.0,None,True,False,True,Running,3.45,0.0,None,False,True
+2026-12-23 08:41:54,JAM-B003,JAR-0449,Running,250.0,252.37,2.61,0.0,None,True,False,True,Running,3.74,0.0,None,False,True
+2026-12-23 08:42:00,JAM-B003,JAR-0450,Running,250.0,246.87,2.26,0.0,None,True,False,True,Running,3.27,0.0,None,False,True
+2026-12-23 08:42:06,JAM-B003,JAR-0451,Running,250.0,255.36,2.45,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:42:08,JAM-B003,JAR-0452,Running,250.0,254.48,2.59,0.0,None,True,False,True,Running,2.95,0.0,None,False,True
+2026-12-23 08:42:14,JAM-B003,JAR-0453,Running,250.0,243.66,2.31,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:42:16,JAM-B003,JAR-0454,Running,250.0,248.51,2.44,0.0,None,True,False,True,Running,3.03,0.0,None,False,True
+2026-12-23 08:42:21,JAM-B003,JAR-0455,Running,250.0,256.3,2.41,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:42:24,JAM-B003,JAR-0456,Running,250.0,255.84,2.43,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:42:26,JAM-B003,JAR-0457,Running,250.0,249.41,2.45,0.0,None,True,False,True,Running,3.57,0.0,None,False,True
+2026-12-23 08:42:32,JAM-B003,JAR-0458,Running,250.0,246.25,2.57,0.0,None,True,False,True,Running,3.2,0.0,None,False,True
+2026-12-23 08:42:38,JAM-B003,JAR-0459,Running,250.0,254.59,2.67,0.0,None,True,False,True,Running,3.15,0.0,None,False,True
+2026-12-23 08:42:44,JAM-B003,JAR-0460,Running,250.0,249.67,2.66,0.0,None,True,False,True,Running,2.96,0.0,None,False,True
+2026-12-23 08:42:50,JAM-B003,JAR-0461,Running,250.0,248.05,2.85,0.0,None,True,False,True,Running,3.8,0.0,None,False,True
+2026-12-23 08:42:56,JAM-B003,JAR-0462,Running,250.0,254.89,2.58,0.0,None,True,False,True,Running,3.19,0.0,None,False,True
+2026-12-23 08:43:02,JAM-B003,JAR-0463,Running,250.0,249.32,2.38,0.0,None,True,False,True,Running,2.95,0.0,None,False,True
+2026-12-23 08:43:07,JAM-B003,JAR-0464,Running,250.0,248.39,2.29,0.0,None,True,False,True,Running,3.1,0.0,None,False,True
+2026-12-23 08:43:21,JAM-B003,JAR-0465,Stopped,250.0,245.37,2.43,8.03,Filling nozzle interruption,True,False,True,Running,3.32,0.0,None,False,True
+2026-12-23 08:43:41,JAM-B003,JAR-0466,Stopped,250.0,238.95,2.83,14.36,Filling nozzle interruption,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:44:02,JAM-B003,JAR-0467,Stopped,250.0,244.49,2.77,18.13,Filling nozzle interruption,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:44:22,JAM-B003,JAR-0468,Stopped,250.0,238.99,2.28,17.39,Filling nozzle interruption,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:44:33,JAM-B003,JAR-0469,Stopped,250.0,239.94,2.78,8.4,Filling nozzle interruption,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:44:45,JAM-B003,JAR-0470,Stopped,250.0,245.3,2.54,8.97,Filling nozzle interruption,True,False,True,Running,3.32,0.0,None,False,True
+2026-12-23 08:45:06,JAM-B003,JAR-0471,Stopped,250.0,240.28,2.39,15.83,Filling nozzle interruption,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:45:18,JAM-B003,JAR-0472,Stopped,250.0,242.15,2.76,8.87,Filling nozzle interruption,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:45:38,JAM-B003,JAR-0473,Stopped,250.0,242.27,2.03,18.09,Filling nozzle interruption,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:45:59,JAM-B003,JAR-0474,Stopped,250.0,240.22,2.68,18.65,Filling nozzle interruption,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:46:17,JAM-B003,JAR-0475,Stopped,250.0,242.82,2.56,15.78,Filling nozzle interruption,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:46:29,JAM-B003,JAR-0476,Stopped,250.0,245.08,2.35,9.4,Filling nozzle interruption,True,False,True,Running,3.24,0.0,None,False,True
+2026-12-23 08:46:49,JAM-B003,JAR-0477,Stopped,250.0,246.18,2.39,14.47,Filling nozzle interruption,True,False,True,Running,2.91,0.0,None,False,True
+2026-12-23 08:47:13,JAM-B003,JAR-0478,Stopped,250.0,241.69,2.47,18.16,Filling nozzle interruption,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:47:32,JAM-B003,JAR-0479,Stopped,250.0,245.28,2.51,16.15,Filling nozzle interruption,True,False,True,Running,3.36,0.0,None,False,True
+2026-12-23 08:47:49,JAM-B003,JAR-0480,Stopped,250.0,244.59,2.73,10.94,Filling nozzle interruption,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:47:51,JAM-B003,JAR-0481,Running,250.0,252.85,2.52,0.0,None,True,False,True,Running,3.1,0.0,None,False,True
+2026-12-23 08:47:57,JAM-B003,JAR-0482,Running,250.0,245.45,2.74,0.0,None,True,False,True,Running,3.28,0.0,None,False,True
+2026-12-23 08:48:03,JAM-B003,JAR-0483,Running,250.0,243.86,2.42,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:48:05,JAM-B003,JAR-0484,Running,250.0,247.94,2.71,0.0,None,True,False,True,Running,2.74,0.0,None,False,True
+2026-12-23 08:48:11,JAM-B003,JAR-0485,Running,250.0,253.68,2.69,0.0,None,True,False,True,Running,3.14,0.0,None,False,True
+2026-12-23 08:48:17,JAM-B003,JAR-0486,Running,250.0,252.11,3.02,0.0,None,True,False,True,Running,3.32,0.0,None,False,True
+2026-12-23 08:48:23,JAM-B003,JAR-0487,Running,250.0,251.9,2.43,0.0,None,True,False,True,Running,3.3,0.0,None,False,True
+2026-12-23 08:48:29,JAM-B003,JAR-0488,Running,250.0,247.81,2.54,0.0,None,True,False,True,Running,3.57,0.0,None,False,True
+2026-12-23 08:48:35,JAM-B003,JAR-0489,Running,250.0,254.18,2.46,0.0,None,True,False,True,Running,3.06,0.0,None,False,True
+2026-12-23 08:48:40,JAM-B003,JAR-0490,Running,250.0,247.55,2.65,0.0,None,True,False,True,Running,3.44,0.0,None,False,True
+2026-12-23 08:48:46,JAM-B003,JAR-0491,Running,250.0,250.41,2.4,0.0,None,True,False,True,Running,2.72,0.0,Packaging quality defect,True,False
+2026-12-23 08:48:51,JAM-B003,JAR-0492,Running,250.0,247.59,2.45,0.0,None,True,False,True,Running,3.09,0.0,None,False,True
+2026-12-23 08:49:01,JAM-B003,JAR-0493,Stopped,250.0,252.96,2.29,4.13,Brief filling interruption,True,False,True,Running,3.41,0.0,None,False,True
+2026-12-23 08:49:07,JAM-B003,JAR-0494,Running,250.0,246.08,2.67,0.0,None,True,False,True,Running,3.17,0.0,None,False,True
+2026-12-23 08:49:12,JAM-B003,JAR-0495,Running,250.0,259.48,2.25,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:49:15,JAM-B003,JAR-0496,Running,250.0,253.69,2.73,0.0,None,True,False,True,Running,3.32,0.0,None,False,True
+2026-12-23 08:49:21,JAM-B003,JAR-0497,Running,250.0,254.55,2.59,0.0,None,True,False,True,Running,3.16,0.0,None,False,True
+2026-12-23 08:49:27,JAM-B003,JAR-0498,Running,250.0,247.47,2.68,0.0,None,True,False,True,Running,3.06,0.0,None,False,True
+2026-12-23 08:49:33,JAM-B003,JAR-0499,Running,250.0,249.41,2.73,0.0,None,True,False,True,Running,3.54,0.0,None,False,True
+2026-12-23 08:49:39,JAM-B003,JAR-0500,Running,250.0,249.77,2.83,0.0,None,True,False,True,Running,3.12,0.0,None,False,True
+2026-12-23 08:49:45,JAM-B003,JAR-0501,Running,250.0,247.02,2.66,0.0,None,True,False,True,Running,2.93,0.0,None,False,True
+2026-12-23 08:49:50,JAM-B003,JAR-0502,Running,250.0,250.25,2.83,0.0,None,True,False,True,Running,2.74,0.0,None,False,True
+2026-12-23 08:49:55,JAM-B003,JAR-0503,Running,250.0,250.44,2.21,0.0,None,True,False,True,Running,2.87,0.0,None,False,True
+2026-12-23 08:50:01,JAM-B003,JAR-0504,Running,250.0,251.16,2.62,0.0,None,True,False,True,Running,3.39,0.0,None,False,True
+2026-12-23 08:50:07,JAM-B003,JAR-0505,Running,250.0,251.94,2.6,0.0,None,True,False,True,Running,3.1,0.0,None,False,True
+2026-12-23 08:50:13,JAM-B003,JAR-0506,Running,250.0,249.64,2.63,0.0,None,True,False,True,Running,3.04,0.0,None,False,True
+2026-12-23 08:50:18,JAM-B003,JAR-0507,Running,250.0,253.72,2.33,0.0,None,True,False,True,Running,2.98,0.0,None,False,True
+2026-12-23 08:50:23,JAM-B003,JAR-0508,Running,250.0,253.88,2.3,0.0,None,True,False,True,Running,3.1,0.0,None,False,True
+2026-12-23 08:50:29,JAM-B003,JAR-0509,Running,250.0,245.44,2.55,0.0,None,True,False,True,Running,3.08,0.0,None,False,True
+2026-12-23 08:50:34,JAM-B003,JAR-0510,Running,250.0,251.36,2.15,0.0,None,True,False,True,Running,3.59,0.0,None,False,True
+2026-12-23 08:50:40,JAM-B003,JAR-0511,Running,250.0,247.26,2.71,0.0,None,True,False,True,Running,2.88,0.0,None,False,True
+2026-12-23 08:50:46,JAM-B003,JAR-0512,Running,250.0,253.04,2.71,0.0,None,True,False,True,Running,2.86,0.0,None,False,True
+2026-12-23 08:50:52,JAM-B003,JAR-0513,Running,250.0,254.48,2.71,0.0,None,True,False,True,Running,3.01,0.0,None,False,True
+2026-12-23 08:50:57,JAM-B003,JAR-0514,Running,250.0,248.48,2.81,0.0,None,True,False,True,Running,3.61,0.0,None,False,True
+2026-12-23 08:51:04,JAM-B003,JAR-0515,Running,250.0,249.5,2.5,0.0,None,True,False,True,Running,3.6,0.0,None,False,True
+2026-12-23 08:51:10,JAM-B003,JAR-0516,Running,250.0,245.56,2.76,0.0,None,True,False,True,Running,3.13,0.0,None,False,True
+2026-12-23 08:51:15,JAM-B003,JAR-0517,Running,250.0,252.02,2.37,0.0,None,True,False,True,Running,3.25,0.0,None,False,True
+2026-12-23 08:51:21,JAM-B003,JAR-0518,Running,250.0,251.16,2.55,0.0,None,True,False,True,Running,3.21,0.0,None,False,True
+2026-12-23 08:51:27,JAM-B003,JAR-0519,Running,250.0,257.72,2.43,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:51:34,JAM-B003,JAR-0520,Stopped,250.0,249.88,2.54,4.29,Brief filling interruption,True,False,True,Running,3.23,0.0,None,False,True
+2026-12-23 08:51:39,JAM-B003,JAR-0521,Running,250.0,247.02,2.31,0.0,None,True,False,True,Running,3.05,0.0,None,False,True
+2026-12-23 08:51:45,JAM-B003,JAR-0522,Running,250.0,249.26,2.83,0.0,None,True,False,True,Running,2.87,0.0,None,False,True
+2026-12-23 08:51:51,JAM-B003,JAR-0523,Running,250.0,256.03,2.59,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:51:53,JAM-B003,JAR-0524,Running,250.0,252.43,2.8,0.0,None,True,False,True,Running,3.19,0.0,None,False,True
+2026-12-23 08:51:59,JAM-B003,JAR-0525,Running,250.0,245.4,2.41,0.0,None,True,False,True,Running,3.4,0.0,Packaging quality defect,True,False
+2026-12-23 08:52:05,JAM-B003,JAR-0526,Running,250.0,257.47,2.67,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:52:08,JAM-B003,JAR-0527,Running,250.0,248.24,2.5,0.0,None,True,False,True,Running,3.47,0.0,None,False,True
+2026-12-23 08:52:14,JAM-B003,JAR-0528,Running,250.0,248.66,2.97,0.0,None,True,False,True,Running,3.23,0.0,None,False,True
+2026-12-23 08:52:20,JAM-B003,JAR-0529,Running,250.0,254.02,2.44,0.0,None,True,False,True,Running,2.69,0.0,None,False,True
+2026-12-23 08:52:25,JAM-B003,JAR-0530,Running,250.0,247.1,2.62,0.0,None,True,False,True,Running,3.2,0.0,None,False,True
+2026-12-23 08:52:31,JAM-B003,JAR-0531,Running,250.0,251.04,2.4,0.0,None,True,False,True,Running,3.34,0.0,None,False,True
+2026-12-23 08:52:37,JAM-B003,JAR-0532,Running,250.0,251.85,2.75,0.0,None,True,False,True,Running,3.18,0.0,None,False,True
+2026-12-23 08:52:43,JAM-B003,JAR-0533,Running,250.0,249.55,2.78,0.0,None,True,False,True,Running,3.08,0.0,None,False,True
+2026-12-23 08:52:48,JAM-B003,JAR-0534,Running,250.0,251.99,2.64,0.0,None,True,False,True,Running,3.56,0.0,None,False,True
+2026-12-23 08:52:54,JAM-B003,JAR-0535,Running,250.0,249.71,2.39,0.0,None,True,False,True,Running,2.92,0.0,None,False,True
+2026-12-23 08:53:00,JAM-B003,JAR-0536,Running,250.0,248.8,2.43,0.0,None,True,False,True,Running,3.25,0.0,None,False,True
+2026-12-23 08:53:05,JAM-B003,JAR-0537,Running,250.0,250.02,2.5,0.0,None,True,False,True,Running,3.31,0.0,None,False,True
+2026-12-23 08:53:11,JAM-B003,JAR-0538,Running,250.0,250.79,2.7,0.0,None,True,False,True,Running,3.39,0.0,None,False,True
+2026-12-23 08:53:17,JAM-B003,JAR-0539,Running,250.0,243.44,2.55,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:53:20,JAM-B003,JAR-0540,Running,250.0,248.23,2.74,0.0,None,True,False,True,Running,3.26,0.0,None,False,True
+2026-12-23 08:53:26,JAM-B003,JAR-0541,Running,250.0,245.59,2.68,0.0,None,True,False,True,Running,3.24,0.0,None,False,True
+2026-12-23 08:53:32,JAM-B003,JAR-0542,Running,250.0,253.56,2.43,0.0,None,True,False,True,Running,3.66,0.0,None,False,True
+2026-12-23 08:53:38,JAM-B003,JAR-0543,Running,250.0,257.65,2.43,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:53:40,JAM-B003,JAR-0544,Running,250.0,248.02,2.37,0.0,None,True,False,True,Running,3.46,0.0,Packaging quality defect,True,False
+2026-12-23 08:53:46,JAM-B003,JAR-0545,Running,250.0,250.5,2.69,0.0,None,True,False,True,Running,3.0,0.0,None,False,True
+2026-12-23 08:53:52,JAM-B003,JAR-0546,Running,250.0,252.96,2.84,0.0,None,True,False,True,Running,3.39,0.0,None,False,True
+2026-12-23 08:53:58,JAM-B003,JAR-0547,Running,250.0,245.25,2.4,0.0,None,True,False,True,Running,3.25,0.0,None,False,True
+2026-12-23 08:54:04,JAM-B003,JAR-0548,Running,250.0,252.12,2.59,0.0,None,True,False,True,Running,3.3,0.0,None,False,True
+2026-12-23 08:54:10,JAM-B003,JAR-0549,Running,250.0,247.46,2.67,0.0,None,True,False,True,Stopped,3.07,3.56,Brief packaging interruption,False,True
+2026-12-23 08:54:19,JAM-B003,JAR-0550,Running,250.0,252.04,2.74,0.0,None,True,False,True,Running,3.15,0.0,None,False,True
+2026-12-23 08:54:25,JAM-B003,JAR-0551,Running,250.0,250.97,2.51,0.0,None,True,False,True,Running,3.29,0.0,None,False,True
+2026-12-23 08:54:31,JAM-B003,JAR-0552,Running,250.0,250.91,2.87,0.0,None,True,False,True,Running,2.97,0.0,None,False,True
+2026-12-23 08:54:36,JAM-B003,JAR-0553,Running,250.0,247.05,2.44,0.0,None,True,False,True,Running,3.13,0.0,None,False,True
+2026-12-23 08:54:42,JAM-B003,JAR-0554,Running,250.0,252.08,2.54,0.0,None,True,False,True,Running,3.37,0.0,None,False,True
+2026-12-23 08:54:48,JAM-B003,JAR-0555,Running,250.0,247.65,2.39,0.0,None,True,False,True,Running,2.9,0.0,None,False,True
+2026-12-23 08:54:53,JAM-B003,JAR-0556,Running,250.0,250.15,2.73,0.0,None,True,False,True,Running,2.76,0.0,None,False,True
+2026-12-23 08:54:59,JAM-B003,JAR-0557,Running,250.0,251.44,2.66,0.0,None,True,False,True,Running,2.83,0.0,None,False,True
+2026-12-23 08:55:04,JAM-B003,JAR-0558,Running,250.0,244.8,2.67,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:55:07,JAM-B003,JAR-0559,Running,250.0,248.64,2.42,0.0,None,True,False,True,Running,2.84,0.0,None,False,True
+2026-12-23 08:55:12,JAM-B003,JAR-0560,Running,250.0,249.56,2.34,0.0,None,True,False,True,Running,2.87,0.0,None,False,True
+2026-12-23 08:55:17,JAM-B003,JAR-0561,Running,250.0,247.82,2.47,0.0,None,True,False,True,Running,3.12,0.0,None,False,True
+2026-12-23 08:55:23,JAM-B003,JAR-0562,Running,250.0,251.82,2.49,0.0,None,True,False,True,Running,3.46,0.0,None,False,True
+2026-12-23 08:55:29,JAM-B003,JAR-0563,Running,250.0,252.68,2.54,0.0,None,True,False,True,Running,3.45,0.0,None,False,True
+2026-12-23 08:55:35,JAM-B003,JAR-0564,Running,250.0,258.49,2.77,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:55:38,JAM-B003,JAR-0565,Running,250.0,250.32,2.81,0.0,None,True,False,True,Running,2.74,0.0,None,False,True
+2026-12-23 08:55:43,JAM-B003,JAR-0566,Running,250.0,249.76,2.39,0.0,None,True,False,True,Running,2.88,0.0,None,False,True
+2026-12-23 08:55:48,JAM-B003,JAR-0567,Running,250.0,255.74,2.47,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:55:51,JAM-B003,JAR-0568,Running,250.0,248.16,2.71,0.0,None,True,False,True,Running,3.47,0.0,None,False,True
+2026-12-23 08:55:57,JAM-B003,JAR-0569,Running,250.0,254.23,2.34,0.0,None,True,False,True,Running,3.26,0.0,Packaging quality defect,True,False
+2026-12-23 08:56:03,JAM-B003,JAR-0570,Running,250.0,246.79,2.61,0.0,None,True,False,True,Running,3.42,0.0,None,False,True
+2026-12-23 08:56:09,JAM-B003,JAR-0571,Running,250.0,244.66,2.54,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:56:11,JAM-B003,JAR-0572,Running,250.0,251.3,2.48,0.0,None,True,False,True,Running,3.61,0.0,None,False,True
+2026-12-23 08:56:17,JAM-B003,JAR-0573,Running,250.0,245.85,2.57,0.0,None,True,False,True,Running,3.6,0.0,None,False,True
+2026-12-23 08:56:23,JAM-B003,JAR-0574,Running,250.0,249.85,2.06,0.0,None,True,False,True,Running,3.0,0.0,None,False,True
+2026-12-23 08:56:29,JAM-B003,JAR-0575,Running,250.0,248.57,2.52,0.0,None,True,False,True,Running,2.92,0.0,None,False,True
+2026-12-23 08:56:34,JAM-B003,JAR-0576,Running,250.0,248.48,2.41,0.0,None,True,False,True,Running,3.39,0.0,None,False,True
+2026-12-23 08:56:40,JAM-B003,JAR-0577,Running,250.0,253.83,2.42,0.0,None,True,False,True,Running,3.47,0.0,None,False,True
+2026-12-23 08:56:46,JAM-B003,JAR-0578,Running,250.0,251.05,2.51,0.0,None,True,False,True,Running,3.34,0.0,None,False,True
+2026-12-23 08:56:52,JAM-B003,JAR-0579,Running,250.0,249.77,2.63,0.0,None,True,False,True,Running,3.24,0.0,None,False,True
+2026-12-23 08:56:58,JAM-B003,JAR-0580,Running,250.0,253.71,2.72,0.0,None,True,False,True,Running,3.33,0.0,None,False,True
+2026-12-23 08:57:03,JAM-B003,JAR-0581,Running,250.0,248.31,2.37,0.0,None,True,False,True,Running,3.36,0.0,None,False,True
+2026-12-23 08:57:09,JAM-B003,JAR-0582,Running,250.0,253.28,2.75,0.0,None,True,False,True,Running,3.03,0.0,None,False,True
+2026-12-23 08:57:15,JAM-B003,JAR-0583,Running,250.0,248.81,2.26,0.0,None,True,False,True,Running,3.39,0.0,None,False,True
+2026-12-23 08:57:21,JAM-B003,JAR-0584,Running,250.0,250.24,2.66,0.0,None,True,False,True,Running,3.13,0.0,None,False,True
+2026-12-23 08:57:26,JAM-B003,JAR-0585,Running,250.0,248.49,2.21,0.0,None,True,False,True,Running,3.13,0.0,None,False,True
+2026-12-23 08:57:32,JAM-B003,JAR-0586,Running,250.0,243.81,2.36,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:57:34,JAM-B003,JAR-0587,Running,250.0,256.41,2.69,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 08:57:37,JAM-B003,JAR-0588,Running,250.0,249.12,2.29,0.0,None,True,False,True,Running,3.24,0.0,None,False,True
+2026-12-23 08:57:42,JAM-B003,JAR-0589,Running,250.0,251.6,2.56,0.0,None,True,False,True,Running,3.0,0.0,None,False,True
+2026-12-23 08:57:48,JAM-B003,JAR-0590,Running,250.0,248.01,2.44,0.0,None,True,False,True,Running,3.24,0.0,Packaging quality defect,True,False
+2026-12-23 08:57:54,JAM-B003,JAR-0591,Running,250.0,246.47,2.59,0.0,None,True,False,True,Running,2.88,0.0,None,False,True
+2026-12-23 08:57:59,JAM-B003,JAR-0592,Running,250.0,250.47,2.6,0.0,None,True,False,True,Running,2.82,0.0,None,False,True
+2026-12-23 08:58:04,JAM-B003,JAR-0593,Running,250.0,247.69,2.55,0.0,None,True,False,True,Running,3.13,0.0,None,False,True
+2026-12-23 08:58:10,JAM-B003,JAR-0594,Running,250.0,251.23,2.59,0.0,None,True,False,True,Running,3.03,0.0,Packaging quality defect,True,False
+2026-12-23 08:58:16,JAM-B003,JAR-0595,Running,250.0,248.1,2.55,0.0,None,True,False,True,Running,3.07,0.0,None,False,True
+2026-12-23 08:58:21,JAM-B003,JAR-0596,Running,250.0,246.02,2.41,0.0,None,True,False,True,Running,3.35,0.0,None,False,True
+2026-12-23 08:58:27,JAM-B003,JAR-0597,Running,250.0,248.12,2.22,0.0,None,True,False,True,Running,3.41,0.0,None,False,True
+2026-12-23 08:58:32,JAM-B003,JAR-0598,Running,250.0,245.26,2.28,0.0,None,True,False,True,Running,3.62,0.0,None,False,True
+2026-12-23 08:58:38,JAM-B003,JAR-0599,Running,250.0,249.85,2.27,0.0,None,True,False,True,Running,2.69,0.0,None,False,True
+2026-12-23 08:58:43,JAM-B003,JAR-0600,Running,250.0,250.25,2.35,0.0,None,True,False,True,Running,3.44,0.0,None,False,True
+2026-12-23 08:58:49,JAM-B004,JAR-0601,Running,250.0,249.75,2.4,0.0,None,True,False,True,Running,3.16,0.0,None,False,True
+2026-12-23 08:58:55,JAM-B004,JAR-0602,Running,250.0,251.16,2.47,0.0,None,True,False,True,Running,3.6,0.0,None,False,True
+2026-12-23 08:59:01,JAM-B004,JAR-0603,Running,250.0,250.24,2.34,0.0,None,True,False,True,Running,3.53,0.0,None,False,True
+2026-12-23 08:59:07,JAM-B004,JAR-0604,Running,250.0,254.24,2.35,0.0,None,True,False,True,Running,3.41,0.0,None,False,True
+2026-12-23 08:59:13,JAM-B004,JAR-0605,Running,250.0,249.28,2.6,0.0,None,True,False,True,Running,3.64,0.0,Packaging quality defect,True,False
+2026-12-23 08:59:18,JAM-B004,JAR-0606,Running,250.0,251.55,2.12,0.0,None,True,False,True,Running,3.58,0.0,None,False,True
+2026-12-23 08:59:24,JAM-B004,JAR-0607,Running,250.0,247.93,2.44,0.0,None,True,False,True,Running,3.59,0.0,None,False,True
+2026-12-23 08:59:30,JAM-B004,JAR-0608,Running,250.0,246.96,2.16,0.0,None,True,False,True,Running,3.92,0.0,None,False,True
+2026-12-23 08:59:37,JAM-B004,JAR-0609,Running,250.0,252.06,2.66,0.0,None,True,False,True,Running,3.32,0.0,None,False,True
+2026-12-23 08:59:42,JAM-B004,JAR-0610,Running,250.0,251.34,2.16,0.0,None,True,False,True,Running,3.34,0.0,None,False,True
+2026-12-23 08:59:48,JAM-B004,JAR-0611,Running,250.0,251.96,2.31,0.0,None,True,False,True,Running,3.73,0.0,None,False,True
+2026-12-23 08:59:54,JAM-B004,JAR-0612,Running,250.0,250.58,2.53,0.0,None,True,False,True,Running,3.34,0.0,None,False,True
+2026-12-23 09:00:00,JAM-B004,JAR-0613,Running,250.0,250.53,2.35,0.0,None,True,False,True,Running,3.39,0.0,None,False,True
+2026-12-23 09:00:06,JAM-B004,JAR-0614,Running,250.0,251.31,2.36,0.0,None,True,False,True,Running,3.73,0.0,None,False,True
+2026-12-23 09:00:12,JAM-B004,JAR-0615,Running,250.0,253.63,2.43,0.0,None,True,False,True,Running,3.51,0.0,None,False,True
+2026-12-23 09:00:18,JAM-B004,JAR-0616,Running,250.0,246.93,2.49,0.0,None,True,False,True,Running,3.67,0.0,None,False,True
+2026-12-23 09:00:24,JAM-B004,JAR-0617,Running,250.0,249.33,2.46,0.0,None,True,False,True,Running,3.38,0.0,None,False,True
+2026-12-23 09:00:30,JAM-B004,JAR-0618,Running,250.0,250.09,2.27,0.0,None,True,False,True,Running,3.0,0.0,None,False,True
+2026-12-23 09:00:35,JAM-B004,JAR-0619,Running,250.0,247.09,2.47,0.0,None,True,False,True,Running,3.37,0.0,None,False,True
+2026-12-23 09:00:41,JAM-B004,JAR-0620,Running,250.0,250.77,2.64,0.0,None,True,False,True,Running,3.07,0.0,None,False,True
+2026-12-23 09:00:47,JAM-B004,JAR-0621,Running,250.0,248.21,2.56,0.0,None,True,False,True,Running,3.49,0.0,None,False,True
+2026-12-23 09:00:53,JAM-B004,JAR-0622,Running,250.0,248.57,2.35,0.0,None,True,False,True,Running,3.66,0.0,None,False,True
+2026-12-23 09:00:58,JAM-B004,JAR-0623,Running,250.0,247.39,2.27,0.0,None,True,False,True,Running,2.97,0.0,None,False,True
+2026-12-23 09:01:04,JAM-B004,JAR-0624,Running,250.0,250.9,2.36,0.0,None,True,False,True,Running,3.19,0.0,Packaging quality defect,True,False
+2026-12-23 09:01:09,JAM-B004,JAR-0625,Running,250.0,249.63,2.17,0.0,None,True,False,True,Running,3.82,0.0,None,False,True
+2026-12-23 09:01:15,JAM-B004,JAR-0626,Running,250.0,251.87,2.49,0.0,None,True,False,True,Running,3.6,0.0,None,False,True
+2026-12-23 09:01:21,JAM-B004,JAR-0627,Running,250.0,248.66,2.39,0.0,None,True,False,True,Running,3.48,0.0,None,False,True
+2026-12-23 09:01:27,JAM-B004,JAR-0628,Running,250.0,251.42,2.16,0.0,None,True,False,True,Running,3.42,0.0,None,False,True
+2026-12-23 09:01:33,JAM-B004,JAR-0629,Running,250.0,247.75,2.77,0.0,None,True,False,True,Running,3.2,0.0,None,False,True
+2026-12-23 09:01:39,JAM-B004,JAR-0630,Running,250.0,253.96,2.64,0.0,None,True,False,True,Running,3.31,0.0,None,False,True
+2026-12-23 09:01:45,JAM-B004,JAR-0631,Running,250.0,246.1,2.3,0.0,None,True,False,True,Running,3.64,0.0,None,False,True
+2026-12-23 09:01:51,JAM-B004,JAR-0632,Running,250.0,250.15,2.66,0.0,None,True,False,True,Running,2.99,0.0,None,False,True
+2026-12-23 09:01:56,JAM-B004,JAR-0633,Running,250.0,251.42,2.39,0.0,None,True,False,True,Running,3.26,0.0,Packaging quality defect,True,False
+2026-12-23 09:02:02,JAM-B004,JAR-0634,Running,250.0,245.92,2.42,0.0,None,True,False,True,Running,3.7,0.0,None,False,True
+2026-12-23 09:02:08,JAM-B004,JAR-0635,Running,250.0,250.72,2.35,0.0,None,True,False,True,Running,3.18,0.0,None,False,True
+2026-12-23 09:02:14,JAM-B004,JAR-0636,Running,250.0,250.1,2.76,0.0,None,True,False,True,Running,3.71,0.0,None,False,True
+2026-12-23 09:02:20,JAM-B004,JAR-0637,Running,250.0,248.56,2.61,0.0,None,True,False,True,Running,3.36,0.0,None,False,True
+2026-12-23 09:02:26,JAM-B004,JAR-0638,Running,250.0,250.52,2.64,0.0,None,True,False,True,Running,3.01,0.0,None,False,True
+2026-12-23 09:02:32,JAM-B004,JAR-0639,Running,250.0,249.4,2.28,0.0,None,True,False,True,Running,3.76,0.0,None,False,True
+2026-12-23 09:02:38,JAM-B004,JAR-0640,Running,250.0,253.14,2.41,0.0,None,True,False,True,Running,3.61,0.0,None,False,True
+2026-12-23 09:02:44,JAM-B004,JAR-0641,Running,250.0,249.49,2.46,0.0,None,True,False,True,Running,3.17,0.0,None,False,True
+2026-12-23 09:02:50,JAM-B004,JAR-0642,Running,250.0,249.06,2.47,0.0,None,True,False,True,Running,3.36,0.0,None,False,True
+2026-12-23 09:02:55,JAM-B004,JAR-0643,Running,250.0,246.18,2.2,0.0,None,True,False,True,Running,3.52,0.0,None,False,True
+2026-12-23 09:03:01,JAM-B004,JAR-0644,Running,250.0,247.01,2.05,0.0,None,True,False,True,Running,3.14,0.0,None,False,True
+2026-12-23 09:03:06,JAM-B004,JAR-0645,Running,250.0,248.61,2.41,0.0,None,True,False,True,Running,3.43,0.0,None,False,True
+2026-12-23 09:03:12,JAM-B004,JAR-0646,Running,250.0,247.33,2.45,0.0,None,True,False,True,Running,4.06,0.0,None,False,True
+2026-12-23 09:03:19,JAM-B004,JAR-0647,Running,250.0,245.73,2.38,0.0,None,True,False,True,Running,3.72,0.0,None,False,True
+2026-12-23 09:03:25,JAM-B004,JAR-0648,Running,250.0,247.66,2.37,0.0,None,True,False,True,Running,3.39,0.0,None,False,True
+2026-12-23 09:03:30,JAM-B004,JAR-0649,Running,250.0,251.15,2.26,0.0,None,True,False,True,Running,3.36,0.0,None,False,True
+2026-12-23 09:03:36,JAM-B004,JAR-0650,Running,250.0,251.03,2.35,0.0,None,True,False,True,Running,3.36,0.0,Packaging quality defect,True,False
+2026-12-23 09:03:42,JAM-B004,JAR-0651,Running,250.0,251.69,2.25,0.0,None,True,False,True,Running,3.51,0.0,None,False,True
+2026-12-23 09:03:48,JAM-B004,JAR-0652,Running,250.0,252.06,2.53,0.0,None,True,False,True,Running,3.37,0.0,None,False,True
+2026-12-23 09:03:54,JAM-B004,JAR-0653,Running,250.0,250.62,2.51,0.0,None,True,False,True,Running,3.22,0.0,None,False,True
+2026-12-23 09:03:59,JAM-B004,JAR-0654,Running,250.0,250.16,2.33,0.0,None,True,False,True,Running,3.28,0.0,None,False,True
+2026-12-23 09:04:05,JAM-B004,JAR-0655,Running,250.0,246.51,2.31,0.0,None,True,False,True,Running,2.97,0.0,None,False,True
+2026-12-23 09:04:10,JAM-B004,JAR-0656,Running,250.0,246.33,2.33,0.0,None,True,False,True,Running,3.22,0.0,None,False,True
+2026-12-23 09:04:16,JAM-B004,JAR-0657,Running,250.0,249.61,2.29,0.0,None,True,False,True,Running,3.34,0.0,None,False,True
+2026-12-23 09:04:21,JAM-B004,JAR-0658,Running,250.0,247.2,2.37,0.0,None,True,False,True,Running,2.95,0.0,None,False,True
+2026-12-23 09:04:27,JAM-B004,JAR-0659,Running,250.0,251.3,2.45,0.0,None,True,False,True,Running,3.69,0.0,None,False,True
+2026-12-23 09:04:33,JAM-B004,JAR-0660,Running,250.0,251.65,2.57,0.0,None,True,False,True,Running,3.06,0.0,Packaging quality defect,True,False
+2026-12-23 09:04:39,JAM-B004,JAR-0661,Running,250.0,247.94,2.6,0.0,None,True,False,True,Running,3.51,0.0,None,False,True
+2026-12-23 09:04:45,JAM-B004,JAR-0662,Running,250.0,245.92,2.47,0.0,None,True,False,True,Running,3.74,0.0,None,False,True
+2026-12-23 09:04:51,JAM-B004,JAR-0663,Running,250.0,250.09,2.34,0.0,None,True,False,True,Running,3.28,0.0,None,False,True
+2026-12-23 09:04:56,JAM-B004,JAR-0664,Running,250.0,251.59,2.33,0.0,None,True,False,True,Running,3.36,0.0,None,False,True
+2026-12-23 09:05:02,JAM-B004,JAR-0665,Running,250.0,249.89,2.55,0.0,None,True,False,True,Running,3.21,0.0,None,False,True
+2026-12-23 09:05:08,JAM-B004,JAR-0666,Running,250.0,244.22,2.58,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:05:10,JAM-B004,JAR-0667,Running,250.0,249.78,2.43,0.0,None,True,False,True,Running,3.47,0.0,None,False,True
+2026-12-23 09:05:16,JAM-B004,JAR-0668,Running,250.0,252.53,2.36,0.0,None,True,False,True,Running,3.38,0.0,None,False,True
+2026-12-23 09:05:22,JAM-B004,JAR-0669,Running,250.0,252.11,2.35,0.0,None,True,False,True,Running,3.38,0.0,None,False,True
+2026-12-23 09:05:28,JAM-B004,JAR-0670,Running,250.0,251.88,2.35,0.0,None,True,False,True,Running,3.46,0.0,None,False,True
+2026-12-23 09:05:34,JAM-B004,JAR-0671,Running,250.0,249.61,2.79,0.0,None,True,False,True,Running,3.76,0.0,None,False,True
+2026-12-23 09:05:40,JAM-B004,JAR-0672,Running,250.0,249.3,2.38,0.0,None,True,False,True,Running,3.05,0.0,None,False,True
+2026-12-23 09:05:46,JAM-B004,JAR-0673,Running,250.0,250.19,2.73,0.0,None,True,False,True,Running,3.38,0.0,None,False,True
+2026-12-23 09:05:51,JAM-B004,JAR-0674,Running,250.0,251.3,2.25,0.0,None,True,False,True,Running,3.06,0.0,None,False,True
+2026-12-23 09:05:57,JAM-B004,JAR-0675,Running,250.0,247.47,2.06,0.0,None,True,False,True,Running,3.3,0.0,None,False,True
+2026-12-23 09:06:02,JAM-B004,JAR-0676,Running,250.0,247.4,2.53,0.0,None,True,False,True,Running,2.97,0.0,None,False,True
+2026-12-23 09:06:08,JAM-B004,JAR-0677,Running,250.0,250.69,2.7,0.0,None,True,False,True,Running,3.4,0.0,None,False,True
+2026-12-23 09:06:14,JAM-B004,JAR-0678,Running,250.0,247.19,2.18,0.0,None,True,False,True,Running,3.3,0.0,None,False,True
+2026-12-23 09:06:19,JAM-B004,JAR-0679,Running,250.0,250.65,2.17,0.0,None,True,False,True,Running,3.75,0.0,None,False,True
+2026-12-23 09:06:25,JAM-B004,JAR-0680,Running,250.0,250.12,2.26,0.0,None,True,False,True,Running,3.3,0.0,None,False,True
+2026-12-23 09:06:31,JAM-B004,JAR-0681,Running,250.0,246.89,2.18,0.0,None,True,False,True,Running,3.14,0.0,None,False,True
+2026-12-23 09:06:36,JAM-B004,JAR-0682,Running,250.0,253.94,2.15,0.0,None,True,False,True,Running,3.48,0.0,None,False,True
+2026-12-23 09:06:42,JAM-B004,JAR-0683,Running,250.0,249.49,2.13,0.0,None,True,False,True,Running,4.01,0.0,None,False,True
+2026-12-23 09:06:48,JAM-B004,JAR-0684,Running,250.0,246.71,2.21,0.0,None,True,False,True,Running,4.01,0.0,None,False,True
+2026-12-23 09:06:54,JAM-B004,JAR-0685,Running,250.0,249.46,2.0,0.0,None,True,False,True,Running,3.24,0.0,None,False,True
+2026-12-23 09:06:59,JAM-B004,JAR-0686,Running,250.0,249.3,2.46,0.0,None,True,False,True,Running,3.57,0.0,None,False,True
+2026-12-23 09:07:06,JAM-B004,JAR-0687,Running,250.0,246.87,2.54,0.0,None,True,False,True,Running,3.21,0.0,None,False,True
+2026-12-23 09:07:11,JAM-B004,JAR-0688,Running,250.0,252.42,2.46,0.0,None,True,False,True,Running,3.45,0.0,None,False,True
+2026-12-23 09:07:17,JAM-B004,JAR-0689,Running,250.0,253.26,2.41,0.0,None,True,False,True,Running,3.32,0.0,None,False,True
+2026-12-23 09:07:23,JAM-B004,JAR-0690,Running,250.0,252.72,2.53,0.0,None,True,False,True,Running,3.73,0.0,None,False,True
+2026-12-23 09:07:29,JAM-B004,JAR-0691,Running,250.0,248.4,2.39,0.0,None,True,False,True,Running,3.38,0.0,None,False,True
+2026-12-23 09:07:35,JAM-B004,JAR-0692,Running,250.0,245.59,2.58,0.0,None,True,False,True,Running,3.65,0.0,None,False,True
+2026-12-23 09:07:41,JAM-B004,JAR-0693,Running,250.0,252.95,2.64,0.0,None,True,False,True,Running,3.29,0.0,None,False,True
+2026-12-23 09:07:47,JAM-B004,JAR-0694,Running,250.0,247.7,2.22,0.0,None,True,False,True,Running,3.14,0.0,None,False,True
+2026-12-23 09:07:52,JAM-B004,JAR-0695,Running,250.0,253.74,2.44,0.0,None,True,False,True,Running,3.47,0.0,None,False,True
+2026-12-23 09:07:58,JAM-B004,JAR-0696,Running,250.0,251.71,2.53,0.0,None,True,False,True,Running,3.34,0.0,None,False,True
+2026-12-23 09:08:04,JAM-B004,JAR-0697,Running,250.0,248.63,2.25,0.0,None,True,False,True,Running,3.51,0.0,None,False,True
+2026-12-23 09:08:10,JAM-B004,JAR-0698,Running,250.0,247.72,2.45,0.0,None,True,False,True,Running,3.23,0.0,None,False,True
+2026-12-23 09:08:16,JAM-B004,JAR-0699,Running,250.0,249.46,2.58,0.0,None,True,False,True,Running,3.09,0.0,None,False,True
+2026-12-23 09:08:21,JAM-B004,JAR-0700,Running,250.0,254.93,2.45,0.0,None,True,False,True,Running,3.32,0.0,None,False,True
+2026-12-23 09:08:27,JAM-B004,JAR-0701,Running,250.0,252.57,2.25,0.0,None,True,False,True,Running,3.46,0.0,None,False,True
+2026-12-23 09:08:33,JAM-B004,JAR-0702,Running,250.0,249.75,2.43,0.0,None,True,False,True,Running,3.64,0.0,None,False,True
+2026-12-23 09:08:39,JAM-B004,JAR-0703,Running,250.0,250.8,2.44,0.0,None,True,False,True,Running,3.01,0.0,None,False,True
+2026-12-23 09:08:44,JAM-B004,JAR-0704,Running,250.0,251.4,2.28,0.0,None,True,False,True,Running,3.45,0.0,None,False,True
+2026-12-23 09:08:50,JAM-B004,JAR-0705,Running,250.0,251.31,2.51,0.0,None,True,False,True,Running,3.44,0.0,None,False,True
+2026-12-23 09:08:56,JAM-B004,JAR-0706,Running,250.0,249.62,2.28,0.0,None,True,False,True,Running,3.36,0.0,None,False,True
+2026-12-23 09:09:01,JAM-B004,JAR-0707,Running,250.0,249.67,2.23,0.0,None,True,False,True,Running,3.26,0.0,Packaging quality defect,True,False
+2026-12-23 09:09:07,JAM-B004,JAR-0708,Running,250.0,249.78,2.56,0.0,None,True,False,True,Running,3.26,0.0,None,False,True
+2026-12-23 09:09:13,JAM-B004,JAR-0709,Running,250.0,251.57,2.56,0.0,None,True,False,True,Running,3.38,0.0,None,False,True
+2026-12-23 09:09:19,JAM-B004,JAR-0710,Running,250.0,248.62,2.28,0.0,None,True,False,True,Stopped,3.5,12.76,Packaging conveyor interruption,False,True
+2026-12-23 09:09:37,JAM-B004,JAR-0711,Running,250.0,245.13,2.38,0.0,None,True,False,True,Stopped,3.36,7.21,Packaging conveyor interruption,False,True
+2026-12-23 09:09:50,JAM-B004,JAR-0712,Running,250.0,248.19,2.18,0.0,None,True,False,True,Stopped,3.28,17.95,Packaging conveyor interruption,False,True
+2026-12-23 09:10:14,JAM-B004,JAR-0713,Running,250.0,251.89,2.6,0.0,None,True,False,True,Stopped,3.31,14.19,Packaging conveyor interruption,False,True
+2026-12-23 09:10:34,JAM-B004,JAR-0714,Running,250.0,246.22,2.25,0.0,None,True,False,True,Stopped,3.59,17.11,Packaging conveyor interruption,False,True
+2026-12-23 09:10:57,JAM-B004,JAR-0715,Running,250.0,247.39,2.26,0.0,None,True,False,True,Stopped,2.96,7.89,Packaging conveyor interruption,False,True
+2026-12-23 09:11:10,JAM-B004,JAR-0716,Running,250.0,249.52,2.48,0.0,None,True,False,True,Stopped,3.44,8.29,Packaging conveyor interruption,False,True
+2026-12-23 09:11:24,JAM-B004,JAR-0717,Running,250.0,251.71,2.34,0.0,None,True,False,True,Stopped,3.72,8.16,Packaging conveyor interruption,False,True
+2026-12-23 09:11:38,JAM-B004,JAR-0718,Running,250.0,251.23,2.5,0.0,None,True,False,True,Stopped,3.54,11.94,Packaging conveyor interruption,False,True
+2026-12-23 09:11:57,JAM-B004,JAR-0719,Running,250.0,252.14,2.6,0.0,None,True,False,True,Stopped,3.22,13.24,Packaging conveyor interruption,False,True
+2026-12-23 09:12:15,JAM-B004,JAR-0720,Running,250.0,250.78,2.22,0.0,None,True,False,True,Stopped,3.38,9.0,Packaging conveyor interruption,False,True
+2026-12-23 09:12:30,JAM-B004,JAR-0721,Running,250.0,247.85,2.36,0.0,None,True,False,True,Stopped,3.21,13.64,Packaging conveyor interruption,False,True
+2026-12-23 09:12:49,JAM-B004,JAR-0722,Running,250.0,248.66,2.21,0.0,None,True,False,True,Stopped,3.45,15.06,Packaging conveyor interruption,False,True
+2026-12-23 09:13:10,JAM-B004,JAR-0723,Running,250.0,257.6,2.37,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:13:12,JAM-B004,JAR-0724,Running,250.0,253.12,2.33,0.0,None,True,False,True,Stopped,3.42,12.24,Packaging conveyor interruption,False,True
+2026-12-23 09:13:30,JAM-B004,JAR-0725,Running,250.0,249.13,2.09,0.0,None,True,False,True,Stopped,3.49,9.15,Packaging conveyor interruption,False,True
+2026-12-23 09:13:45,JAM-B004,JAR-0726,Running,250.0,250.79,2.3,0.0,None,True,False,True,Running,3.66,0.0,Packaging quality defect,True,False
+2026-12-23 09:13:51,JAM-B004,JAR-0727,Running,250.0,251.17,2.16,0.0,None,True,False,True,Running,3.34,0.0,None,False,True
+2026-12-23 09:13:56,JAM-B004,JAR-0728,Running,250.0,249.79,2.22,0.0,None,True,False,True,Running,3.67,0.0,None,False,True
+2026-12-23 09:14:02,JAM-B004,JAR-0729,Running,250.0,247.64,2.27,0.0,None,True,False,True,Running,3.5,0.0,None,False,True
+2026-12-23 09:14:08,JAM-B004,JAR-0730,Running,250.0,252.65,2.26,0.0,None,True,False,True,Stopped,3.99,6.2,Brief packaging interruption,False,True
+2026-12-23 09:14:21,JAM-B004,JAR-0731,Running,250.0,249.19,2.47,0.0,None,True,False,True,Running,3.93,0.0,None,False,True
+2026-12-23 09:14:27,JAM-B004,JAR-0732,Running,250.0,247.79,2.5,0.0,None,True,False,True,Running,3.19,0.0,None,False,True
+2026-12-23 09:14:32,JAM-B004,JAR-0733,Running,250.0,250.7,2.03,0.0,None,True,False,True,Running,2.9,0.0,None,False,True
+2026-12-23 09:14:38,JAM-B004,JAR-0734,Running,250.0,249.43,2.65,0.0,None,True,False,True,Running,3.62,0.0,None,False,True
+2026-12-23 09:14:44,JAM-B004,JAR-0735,Running,250.0,250.66,2.41,0.0,None,True,False,True,Running,3.37,0.0,None,False,True
+2026-12-23 09:14:57,JAM-B004,JAR-0736,Stopped,250.0,251.05,2.62,7.34,Brief filling interruption,True,False,True,Running,3.3,0.0,None,False,True
+2026-12-23 09:15:03,JAM-B004,JAR-0737,Running,250.0,247.38,2.99,0.0,None,True,False,True,Running,3.5,0.0,None,False,True
+2026-12-23 09:15:09,JAM-B004,JAR-0738,Running,250.0,251.99,2.28,0.0,None,True,False,True,Running,3.58,0.0,None,False,True
+2026-12-23 09:15:15,JAM-B004,JAR-0739,Running,250.0,251.32,2.62,0.0,None,True,False,True,Running,3.46,0.0,None,False,True
+2026-12-23 09:15:21,JAM-B004,JAR-0740,Running,250.0,248.13,2.41,0.0,None,True,False,True,Running,3.21,0.0,None,False,True
+2026-12-23 09:15:27,JAM-B004,JAR-0741,Running,250.0,251.1,2.44,0.0,None,True,False,True,Running,3.77,0.0,None,False,True
+2026-12-23 09:15:33,JAM-B004,JAR-0742,Running,250.0,245.96,2.49,0.0,None,True,False,True,Running,3.65,0.0,None,False,True
+2026-12-23 09:15:40,JAM-B004,JAR-0743,Running,250.0,249.19,2.67,0.0,None,True,False,True,Running,3.68,0.0,None,False,True
+2026-12-23 09:15:46,JAM-B004,JAR-0744,Running,250.0,248.52,2.56,0.0,None,True,False,True,Running,3.2,0.0,None,False,True
+2026-12-23 09:15:51,JAM-B004,JAR-0745,Running,250.0,247.2,2.37,0.0,None,True,False,True,Running,3.5,0.0,None,False,True
+2026-12-23 09:15:57,JAM-B004,JAR-0746,Running,250.0,251.69,2.33,0.0,None,True,False,True,Running,3.31,0.0,None,False,True
+2026-12-23 09:16:02,JAM-B004,JAR-0747,Running,250.0,251.76,1.94,0.0,None,True,False,True,Running,3.3,0.0,None,False,True
+2026-12-23 09:16:08,JAM-B004,JAR-0748,Running,250.0,249.71,2.28,0.0,None,True,False,True,Running,3.29,0.0,None,False,True
+2026-12-23 09:16:14,JAM-B004,JAR-0749,Running,250.0,250.16,2.63,0.0,None,True,False,True,Running,3.33,0.0,None,False,True
+2026-12-23 09:16:20,JAM-B004,JAR-0750,Running,250.0,249.02,2.37,0.0,None,True,False,True,Running,3.22,0.0,None,False,True
+2026-12-23 09:16:25,JAM-B004,JAR-0751,Running,250.0,250.57,2.4,0.0,None,True,False,True,Running,3.48,0.0,None,False,True
+2026-12-23 09:16:31,JAM-B004,JAR-0752,Running,250.0,250.1,2.41,0.0,None,True,False,True,Stopped,3.39,3.02,Brief packaging interruption,False,True
+2026-12-23 09:16:40,JAM-B004,JAR-0753,Running,250.0,256.65,2.23,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:16:42,JAM-B004,JAR-0754,Running,250.0,246.71,2.42,0.0,None,True,False,True,Running,3.17,0.0,Packaging quality defect,True,False
+2026-12-23 09:16:48,JAM-B004,JAR-0755,Running,250.0,251.25,2.48,0.0,None,True,False,True,Running,3.86,0.0,None,False,True
+2026-12-23 09:16:54,JAM-B004,JAR-0756,Running,250.0,251.27,2.58,0.0,None,True,False,True,Running,3.44,0.0,None,False,True
+2026-12-23 09:17:00,JAM-B004,JAR-0757,Running,250.0,245.52,2.36,0.0,None,True,False,True,Running,3.38,0.0,None,False,True
+2026-12-23 09:17:06,JAM-B004,JAR-0758,Running,250.0,248.03,2.46,0.0,None,True,False,True,Running,3.5,0.0,None,False,True
+2026-12-23 09:17:12,JAM-B004,JAR-0759,Running,250.0,250.2,2.19,0.0,None,True,False,True,Running,3.14,0.0,None,False,True
+2026-12-23 09:17:17,JAM-B004,JAR-0760,Running,250.0,249.01,2.33,0.0,None,True,False,True,Running,3.49,0.0,None,False,True
+2026-12-23 09:17:23,JAM-B004,JAR-0761,Running,250.0,245.19,2.29,0.0,None,True,False,True,Running,3.51,0.0,None,False,True
+2026-12-23 09:17:29,JAM-B004,JAR-0762,Running,250.0,246.58,2.53,0.0,None,True,False,True,Running,3.12,0.0,None,False,True
+2026-12-23 09:17:34,JAM-B004,JAR-0763,Running,250.0,246.67,2.0,0.0,None,True,False,True,Running,3.28,0.0,None,False,True
+2026-12-23 09:17:40,JAM-B004,JAR-0764,Running,250.0,251.04,2.46,0.0,None,True,False,True,Running,3.58,0.0,None,False,True
+2026-12-23 09:17:46,JAM-B004,JAR-0765,Running,250.0,246.42,2.51,0.0,None,True,False,True,Running,3.45,0.0,None,False,True
+2026-12-23 09:17:52,JAM-B004,JAR-0766,Running,250.0,247.44,2.23,0.0,None,True,False,True,Running,3.42,0.0,None,False,True
+2026-12-23 09:17:57,JAM-B004,JAR-0767,Running,250.0,249.89,2.17,0.0,None,True,False,True,Running,3.23,0.0,None,False,True
+2026-12-23 09:18:03,JAM-B004,JAR-0768,Running,250.0,248.83,2.63,0.0,None,True,False,True,Running,3.39,0.0,None,False,True
+2026-12-23 09:18:09,JAM-B004,JAR-0769,Running,250.0,251.64,2.38,0.0,None,True,False,True,Running,3.36,0.0,None,False,True
+2026-12-23 09:18:15,JAM-B004,JAR-0770,Running,250.0,250.81,2.46,0.0,None,True,False,True,Running,3.69,0.0,None,False,True
+2026-12-23 09:18:21,JAM-B004,JAR-0771,Running,250.0,247.79,2.27,0.0,None,True,False,True,Running,3.44,0.0,None,False,True
+2026-12-23 09:18:26,JAM-B004,JAR-0772,Running,250.0,249.88,2.13,0.0,None,True,False,True,Running,3.53,0.0,None,False,True
+2026-12-23 09:18:32,JAM-B004,JAR-0773,Running,250.0,251.87,2.74,0.0,None,True,False,True,Running,3.6,0.0,None,False,True
+2026-12-23 09:18:38,JAM-B004,JAR-0774,Running,250.0,245.25,2.46,0.0,None,True,False,True,Running,3.14,0.0,None,False,True
+2026-12-23 09:18:44,JAM-B004,JAR-0775,Running,250.0,250.04,2.48,0.0,None,True,False,True,Running,3.4,0.0,None,False,True
+2026-12-23 09:18:50,JAM-B004,JAR-0776,Running,250.0,250.89,2.16,0.0,None,True,False,True,Running,4.02,0.0,None,False,True
+2026-12-23 09:18:56,JAM-B004,JAR-0777,Running,250.0,250.47,2.3,0.0,None,True,False,True,Running,3.39,0.0,Packaging quality defect,True,False
+2026-12-23 09:19:02,JAM-B004,JAR-0778,Running,250.0,251.18,2.58,0.0,None,True,False,True,Running,3.32,0.0,None,False,True
+2026-12-23 09:19:08,JAM-B004,JAR-0779,Running,250.0,248.35,2.45,0.0,None,True,False,True,Running,3.62,0.0,None,False,True
+2026-12-23 09:19:14,JAM-B004,JAR-0780,Running,250.0,248.86,2.45,0.0,None,True,False,True,Running,3.5,0.0,None,False,True
+2026-12-23 09:19:20,JAM-B004,JAR-0781,Running,250.0,250.5,2.48,0.0,None,True,False,True,Running,3.24,0.0,None,False,True
+2026-12-23 09:19:25,JAM-B004,JAR-0782,Running,250.0,249.3,2.48,0.0,None,True,False,True,Running,3.17,0.0,None,False,True
+2026-12-23 09:19:31,JAM-B004,JAR-0783,Running,250.0,246.98,2.46,0.0,None,True,False,True,Running,2.86,0.0,None,False,True
+2026-12-23 09:19:36,JAM-B004,JAR-0784,Running,250.0,252.39,2.13,0.0,None,True,False,True,Running,3.6,0.0,None,False,True
+2026-12-23 09:19:42,JAM-B004,JAR-0785,Running,250.0,247.78,2.53,0.0,None,True,False,True,Running,3.55,0.0,None,False,True
+2026-12-23 09:19:48,JAM-B004,JAR-0786,Running,250.0,248.35,2.63,0.0,None,True,False,True,Running,3.64,0.0,None,False,True
+2026-12-23 09:19:54,JAM-B004,JAR-0787,Running,250.0,246.17,2.35,0.0,None,True,False,True,Running,3.6,0.0,None,False,True
+2026-12-23 09:20:00,JAM-B004,JAR-0788,Running,250.0,250.16,2.38,0.0,None,True,False,True,Running,3.1,0.0,None,False,True
+2026-12-23 09:20:06,JAM-B004,JAR-0789,Running,250.0,253.15,2.27,0.0,None,True,False,True,Running,3.47,0.0,None,False,True
+2026-12-23 09:20:12,JAM-B004,JAR-0790,Running,250.0,250.81,2.4,0.0,None,True,False,True,Running,3.48,0.0,None,False,True
+2026-12-23 09:20:18,JAM-B004,JAR-0791,Running,250.0,250.6,2.59,0.0,None,True,False,True,Running,3.16,0.0,None,False,True
+2026-12-23 09:20:23,JAM-B004,JAR-0792,Running,250.0,252.73,1.92,0.0,None,True,False,True,Running,3.2,0.0,None,False,True
+2026-12-23 09:20:28,JAM-B004,JAR-0793,Running,250.0,250.79,2.28,0.0,None,True,False,True,Running,3.81,0.0,None,False,True
+2026-12-23 09:20:35,JAM-B004,JAR-0794,Running,250.0,247.23,2.54,0.0,None,True,False,True,Running,3.32,0.0,None,False,True
+2026-12-23 09:20:40,JAM-B004,JAR-0795,Running,250.0,249.5,2.46,0.0,None,True,False,True,Running,3.43,0.0,None,False,True
+2026-12-23 09:20:46,JAM-B004,JAR-0796,Running,250.0,250.98,2.52,0.0,None,True,False,True,Running,3.81,0.0,None,False,True
+2026-12-23 09:20:53,JAM-B004,JAR-0797,Running,250.0,250.96,2.46,0.0,None,True,False,True,Running,3.49,0.0,None,False,True
+2026-12-23 09:20:58,JAM-B004,JAR-0798,Running,250.0,251.67,2.31,0.0,None,True,False,True,Running,3.6,0.0,None,False,True
+2026-12-23 09:21:04,JAM-B004,JAR-0799,Running,250.0,251.03,2.35,0.0,None,True,False,True,Running,3.78,0.0,None,False,True
+2026-12-23 09:21:10,JAM-B004,JAR-0800,Running,250.0,251.87,2.37,0.0,None,True,False,True,Running,3.46,0.0,None,False,True
+2026-12-23 09:21:17,JAM-B005,JAR-0801,Running,250.0,252.88,2.62,0.0,None,True,False,True,Running,3.31,0.0,None,False,True
+2026-12-23 09:21:23,JAM-B005,JAR-0802,Running,250.0,252.82,2.89,0.0,None,True,False,True,Running,3.39,0.0,None,False,True
+2026-12-23 09:21:29,JAM-B005,JAR-0803,Running,250.0,245.98,2.58,0.0,None,True,False,True,Running,3.11,0.0,None,False,True
+2026-12-23 09:21:35,JAM-B005,JAR-0804,Running,250.0,248.39,2.91,0.0,None,True,False,True,Running,3.26,0.0,None,False,True
+2026-12-23 09:21:40,JAM-B005,JAR-0805,Running,250.0,260.38,2.37,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:21:43,JAM-B005,JAR-0806,Running,250.0,249.84,2.35,0.0,None,True,False,True,Running,3.61,0.0,None,False,True
+2026-12-23 09:21:49,JAM-B005,JAR-0807,Running,250.0,252.99,2.45,0.0,None,True,False,True,Running,3.14,0.0,None,False,True
+2026-12-23 09:21:54,JAM-B005,JAR-0808,Running,250.0,245.52,2.39,0.0,None,True,False,True,Running,3.1,0.0,None,False,True
+2026-12-23 09:22:00,JAM-B005,JAR-0809,Running,250.0,247.7,2.47,0.0,None,True,False,True,Running,3.25,0.0,None,False,True
+2026-12-23 09:22:06,JAM-B005,JAR-0810,Running,250.0,246.83,2.54,0.0,None,True,False,True,Running,3.21,0.0,None,False,True
+2026-12-23 09:22:11,JAM-B005,JAR-0811,Running,250.0,253.77,2.38,0.0,None,True,False,True,Running,3.29,0.0,None,False,True
+2026-12-23 09:22:23,JAM-B005,JAR-0812,Stopped,250.0,247.64,2.56,6.13,Brief filling interruption,True,False,True,Running,2.99,0.0,None,False,True
+2026-12-23 09:22:29,JAM-B005,JAR-0813,Running,250.0,259.58,2.42,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:22:31,JAM-B005,JAR-0814,Running,250.0,253.02,2.78,0.0,None,True,False,True,Running,3.2,0.0,None,False,True
+2026-12-23 09:22:37,JAM-B005,JAR-0815,Running,250.0,252.12,2.47,0.0,None,True,False,True,Running,3.47,0.0,None,False,True
+2026-12-23 09:22:43,JAM-B005,JAR-0816,Running,250.0,246.43,2.69,0.0,None,True,False,True,Running,3.8,0.0,None,False,True
+2026-12-23 09:22:49,JAM-B005,JAR-0817,Running,250.0,247.53,2.44,0.0,None,True,False,True,Running,3.08,0.0,None,False,True
+2026-12-23 09:22:55,JAM-B005,JAR-0818,Running,250.0,254.21,2.44,0.0,None,True,False,True,Running,3.47,0.0,None,False,True
+2026-12-23 09:23:01,JAM-B005,JAR-0819,Running,250.0,252.72,2.61,0.0,None,True,False,True,Running,3.67,0.0,None,False,True
+2026-12-23 09:23:07,JAM-B005,JAR-0820,Running,250.0,243.11,2.46,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:23:10,JAM-B005,JAR-0821,Running,250.0,252.19,2.68,0.0,None,True,False,True,Running,3.31,0.0,None,False,True
+2026-12-23 09:23:16,JAM-B005,JAR-0822,Running,250.0,247.87,2.63,0.0,None,True,False,True,Running,3.18,0.0,None,False,True
+2026-12-23 09:23:22,JAM-B005,JAR-0823,Running,250.0,248.64,2.71,0.0,None,True,False,True,Running,3.44,0.0,None,False,True
+2026-12-23 09:23:28,JAM-B005,JAR-0824,Running,250.0,248.64,2.54,0.0,None,True,False,True,Running,3.68,0.0,None,False,True
+2026-12-23 09:23:34,JAM-B005,JAR-0825,Running,250.0,248.76,2.61,0.0,None,True,False,True,Running,3.33,0.0,None,False,True
+2026-12-23 09:23:40,JAM-B005,JAR-0826,Running,250.0,249.99,2.48,0.0,None,True,False,True,Running,3.62,0.0,None,False,True
+2026-12-23 09:23:46,JAM-B005,JAR-0827,Running,250.0,249.57,2.5,0.0,None,True,False,True,Running,3.38,0.0,None,False,True
+2026-12-23 09:23:52,JAM-B005,JAR-0828,Running,250.0,245.33,2.69,0.0,None,True,False,True,Running,2.96,0.0,None,False,True
+2026-12-23 09:23:58,JAM-B005,JAR-0829,Running,250.0,244.57,2.64,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:24:00,JAM-B005,JAR-0830,Running,250.0,250.64,2.44,0.0,None,True,False,True,Running,3.15,0.0,None,False,True
+2026-12-23 09:24:06,JAM-B005,JAR-0831,Running,250.0,251.14,3.06,0.0,None,True,False,True,Running,3.7,0.0,None,False,True
+2026-12-23 09:24:13,JAM-B005,JAR-0832,Running,250.0,244.31,2.74,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:24:15,JAM-B005,JAR-0833,Running,250.0,239.93,2.59,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:24:18,JAM-B005,JAR-0834,Running,250.0,249.1,2.67,0.0,None,True,False,True,Running,3.19,0.0,None,False,True
+2026-12-23 09:24:24,JAM-B005,JAR-0835,Running,250.0,248.68,2.56,0.0,None,True,False,True,Running,3.19,0.0,None,False,True
+2026-12-23 09:24:29,JAM-B005,JAR-0836,Running,250.0,244.99,2.27,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:24:32,JAM-B005,JAR-0837,Running,250.0,252.2,2.91,0.0,None,True,False,True,Running,2.62,0.0,None,False,True
+2026-12-23 09:24:37,JAM-B005,JAR-0838,Running,250.0,246.65,2.76,0.0,None,True,False,True,Running,3.61,0.0,None,False,True
+2026-12-23 09:24:44,JAM-B005,JAR-0839,Running,250.0,252.06,2.55,0.0,None,True,False,True,Running,3.64,0.0,None,False,True
+2026-12-23 09:24:50,JAM-B005,JAR-0840,Running,250.0,247.7,2.91,0.0,None,True,False,True,Running,3.38,0.0,None,False,True
+2026-12-23 09:24:56,JAM-B005,JAR-0841,Running,250.0,249.85,2.55,0.0,None,True,False,True,Running,2.81,0.0,None,False,True
+2026-12-23 09:25:02,JAM-B005,JAR-0842,Running,250.0,244.76,2.65,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:25:04,JAM-B005,JAR-0843,Running,250.0,255.58,2.43,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:25:07,JAM-B005,JAR-0844,Running,250.0,247.53,2.69,0.0,None,True,False,True,Running,3.34,0.0,None,False,True
+2026-12-23 09:25:12,JAM-B005,JAR-0845,Running,250.0,242.6,2.31,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:25:15,JAM-B005,JAR-0846,Running,250.0,243.86,2.4,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:25:17,JAM-B005,JAR-0847,Running,250.0,246.13,2.19,0.0,None,True,False,True,Running,3.5,0.0,None,False,True
+2026-12-23 09:25:23,JAM-B005,JAR-0848,Running,250.0,245.67,2.27,0.0,None,True,False,True,Stopped,3.63,6.33,Packaging quality defect,True,False
+2026-12-23 09:25:35,JAM-B005,JAR-0849,Running,250.0,248.78,2.55,0.0,None,True,False,True,Running,3.91,0.0,None,False,True
+2026-12-23 09:25:42,JAM-B005,JAR-0850,Running,250.0,244.43,2.77,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:25:44,JAM-B005,JAR-0851,Running,250.0,249.15,2.45,0.0,None,True,False,True,Running,3.55,0.0,None,False,True
+2026-12-23 09:25:50,JAM-B005,JAR-0852,Running,250.0,250.33,2.39,0.0,None,True,False,True,Running,3.32,0.0,None,False,True
+2026-12-23 09:26:05,JAM-B005,JAR-0853,Stopped,250.0,244.86,2.58,8.98,Brief filling interruption,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:26:08,JAM-B005,JAR-0854,Running,250.0,248.31,2.36,0.0,None,True,False,True,Running,3.54,0.0,None,False,True
+2026-12-23 09:26:14,JAM-B005,JAR-0855,Running,250.0,251.03,2.45,0.0,None,True,False,True,Running,3.33,0.0,None,False,True
+2026-12-23 09:26:19,JAM-B005,JAR-0856,Running,250.0,256.05,2.59,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:26:22,JAM-B005,JAR-0857,Running,250.0,252.13,2.76,0.0,None,True,False,True,Running,3.12,0.0,None,False,True
+2026-12-23 09:26:28,JAM-B005,JAR-0858,Running,250.0,252.34,2.53,0.0,None,True,False,True,Running,3.48,0.0,None,False,True
+2026-12-23 09:26:34,JAM-B005,JAR-0859,Running,250.0,250.1,2.56,0.0,None,True,False,True,Running,3.93,0.0,None,False,True
+2026-12-23 09:26:40,JAM-B005,JAR-0860,Running,250.0,248.05,2.38,0.0,None,True,False,True,Stopped,3.53,10.66,Brief packaging interruption,False,True
+2026-12-23 09:26:57,JAM-B005,JAR-0861,Running,250.0,250.39,2.77,0.0,None,True,False,True,Running,3.39,0.0,None,False,True
+2026-12-23 09:27:03,JAM-B005,JAR-0862,Running,250.0,253.15,2.49,0.0,None,True,False,True,Running,3.07,0.0,None,False,True
+2026-12-23 09:27:09,JAM-B005,JAR-0863,Running,250.0,251.23,2.77,0.0,None,True,False,True,Running,3.66,0.0,None,False,True
+2026-12-23 09:27:15,JAM-B005,JAR-0864,Running,250.0,252.04,2.86,0.0,None,True,False,True,Running,3.23,0.0,None,False,True
+2026-12-23 09:27:37,JAM-B005,JAR-0865,Stopped,250.0,243.24,2.68,15.23,Filling nozzle interruption,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:27:51,JAM-B005,JAR-0866,Stopped,250.0,242.18,2.5,11.62,Filling nozzle interruption,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:28:09,JAM-B005,JAR-0867,Stopped,250.0,242.45,2.8,15.48,Filling nozzle interruption,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:28:23,JAM-B005,JAR-0868,Stopped,250.0,242.35,2.75,11.53,Filling nozzle interruption,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:28:46,JAM-B005,JAR-0869,Stopped,250.0,242.66,2.75,19.81,Filling nozzle interruption,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:29:01,JAM-B005,JAR-0870,Stopped,250.0,241.17,2.66,12.2,Filling nozzle interruption,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:29:16,JAM-B005,JAR-0871,Stopped,250.0,241.2,2.6,13.0,Filling nozzle interruption,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:29:36,JAM-B005,JAR-0872,Stopped,250.0,241.83,2.48,17.41,Filling nozzle interruption,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:29:52,JAM-B005,JAR-0873,Stopped,250.0,244.48,2.52,12.95,Filling nozzle interruption,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:30:14,JAM-B005,JAR-0874,Stopped,250.0,242.8,2.47,19.94,Filling nozzle interruption,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:30:35,JAM-B005,JAR-0875,Stopped,250.0,243.67,2.75,17.94,Filling nozzle interruption,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:30:45,JAM-B005,JAR-0876,Stopped,250.0,239.62,2.24,8.27,Filling nozzle interruption,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:30:58,JAM-B005,JAR-0877,Stopped,250.0,241.51,2.62,9.98,Filling nozzle interruption,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:31:10,JAM-B005,JAR-0878,Stopped,250.0,241.37,2.27,10.06,Filling nozzle interruption,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:31:22,JAM-B005,JAR-0879,Stopped,250.0,241.81,2.63,9.4,Filling nozzle interruption,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:31:33,JAM-B005,JAR-0880,Stopped,250.0,241.98,2.56,8.65,Filling nozzle interruption,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:31:36,JAM-B005,JAR-0881,Running,250.0,251.63,2.42,0.0,None,True,False,True,Running,3.0,0.0,None,False,True
+2026-12-23 09:31:41,JAM-B005,JAR-0882,Running,250.0,251.15,2.4,0.0,None,True,False,True,Running,3.08,0.0,None,False,True
+2026-12-23 09:31:47,JAM-B005,JAR-0883,Running,250.0,251.34,2.55,0.0,None,True,False,True,Running,3.17,0.0,None,False,True
+2026-12-23 09:31:53,JAM-B005,JAR-0884,Running,250.0,247.05,2.71,0.0,None,True,False,True,Running,3.3,0.0,None,False,True
+2026-12-23 09:31:58,JAM-B005,JAR-0885,Running,250.0,249.54,2.08,0.0,None,True,False,True,Running,3.61,0.0,None,False,True
+2026-12-23 09:32:04,JAM-B005,JAR-0886,Running,250.0,254.76,2.7,0.0,None,True,False,True,Stopped,3.03,5.92,Brief packaging interruption,False,True
+2026-12-23 09:32:16,JAM-B005,JAR-0887,Running,250.0,245.73,2.25,0.0,None,True,False,True,Running,3.19,0.0,None,False,True
+2026-12-23 09:32:21,JAM-B005,JAR-0888,Running,250.0,255.22,2.17,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:32:23,JAM-B005,JAR-0889,Running,250.0,246.01,2.37,0.0,None,True,False,True,Running,3.65,0.0,Packaging quality defect,True,False
+2026-12-23 09:32:30,JAM-B005,JAR-0890,Running,250.0,247.22,2.75,0.0,None,True,False,True,Stopped,3.33,7.54,Brief packaging interruption,False,True
+2026-12-23 09:32:43,JAM-B005,JAR-0891,Running,250.0,246.02,2.56,0.0,None,True,False,True,Running,3.16,0.0,Packaging quality defect,True,False
+2026-12-23 09:32:49,JAM-B005,JAR-0892,Running,250.0,241.95,2.61,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:32:51,JAM-B005,JAR-0893,Running,250.0,254.64,2.43,0.0,None,True,False,True,Running,3.39,0.0,None,False,True
+2026-12-23 09:32:58,JAM-B005,JAR-0894,Running,250.0,250.15,2.77,0.0,None,True,False,True,Running,3.42,0.0,None,False,True
+2026-12-23 09:33:03,JAM-B005,JAR-0895,Running,250.0,247.57,2.37,0.0,None,True,False,True,Running,3.34,0.0,None,False,True
+2026-12-23 09:33:09,JAM-B005,JAR-0896,Running,250.0,247.21,2.37,0.0,None,True,False,True,Running,3.91,0.0,None,False,True
+2026-12-23 09:33:15,JAM-B005,JAR-0897,Running,250.0,250.0,2.31,0.0,None,True,False,True,Running,3.34,0.0,None,False,True
+2026-12-23 09:33:21,JAM-B005,JAR-0898,Running,250.0,246.12,2.38,0.0,None,True,False,True,Running,3.8,0.0,None,False,True
+2026-12-23 09:33:27,JAM-B005,JAR-0899,Running,250.0,246.9,2.56,0.0,None,True,False,True,Running,3.31,0.0,None,False,True
+2026-12-23 09:33:33,JAM-B005,JAR-0900,Running,250.0,249.11,2.52,0.0,None,True,False,True,Running,3.6,0.0,None,False,True
+2026-12-23 09:33:39,JAM-B005,JAR-0901,Running,250.0,249.24,2.69,0.0,None,True,False,True,Running,3.56,0.0,None,False,True
+2026-12-23 09:33:45,JAM-B005,JAR-0902,Running,250.0,249.68,2.49,0.0,None,True,False,True,Running,3.77,0.0,None,False,True
+2026-12-23 09:33:52,JAM-B005,JAR-0903,Running,250.0,250.31,2.6,0.0,None,True,False,True,Running,3.4,0.0,None,False,True
+2026-12-23 09:33:58,JAM-B005,JAR-0904,Running,250.0,248.77,2.45,0.0,None,True,False,True,Running,3.52,0.0,None,False,True
+2026-12-23 09:34:04,JAM-B005,JAR-0905,Running,250.0,239.1,2.52,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:34:06,JAM-B005,JAR-0906,Running,250.0,243.61,2.74,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:34:09,JAM-B005,JAR-0907,Running,250.0,247.11,2.84,0.0,None,True,False,True,Running,3.07,0.0,None,False,True
+2026-12-23 09:34:15,JAM-B005,JAR-0908,Running,250.0,255.15,2.56,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:34:17,JAM-B005,JAR-0909,Running,250.0,247.54,2.39,0.0,None,True,False,True,Running,3.24,0.0,None,False,True
+2026-12-23 09:34:23,JAM-B005,JAR-0910,Running,250.0,256.14,2.28,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:34:25,JAM-B005,JAR-0911,Running,250.0,247.35,2.39,0.0,None,True,False,True,Stopped,3.13,13.69,Packaging conveyor interruption,False,True
+2026-12-23 09:34:45,JAM-B005,JAR-0912,Running,250.0,249.65,2.68,0.0,None,True,False,True,Stopped,3.16,13.42,Packaging conveyor interruption,False,True
+2026-12-23 09:35:04,JAM-B005,JAR-0913,Running,250.0,255.3,2.93,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:35:07,JAM-B005,JAR-0914,Running,250.0,247.46,2.43,0.0,None,True,False,True,Stopped,3.38,7.13,Packaging conveyor interruption,False,True
+2026-12-23 09:35:20,JAM-B005,JAR-0915,Running,250.0,250.87,2.36,0.0,None,True,False,True,Stopped,3.4,11.68,Packaging conveyor interruption,False,True
+2026-12-23 09:35:37,JAM-B005,JAR-0916,Running,250.0,251.94,2.57,0.0,None,True,False,True,Stopped,3.54,17.1,Packaging conveyor interruption,False,True
+2026-12-23 09:36:00,JAM-B005,JAR-0917,Running,250.0,245.55,2.56,0.0,None,True,False,True,Stopped,3.35,7.45,Packaging conveyor interruption,False,True
+2026-12-23 09:36:14,JAM-B005,JAR-0918,Running,250.0,245.48,2.38,0.0,None,True,False,True,Stopped,3.34,10.78,Packaging conveyor interruption,False,True
+2026-12-23 09:36:30,JAM-B005,JAR-0919,Running,250.0,244.92,2.48,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:36:33,JAM-B005,JAR-0920,Running,250.0,247.91,2.68,0.0,None,True,False,True,Stopped,3.53,16.12,Packaging conveyor interruption,False,True
+2026-12-23 09:36:55,JAM-B005,JAR-0921,Running,250.0,253.36,2.77,0.0,None,True,False,True,Stopped,3.63,10.28,Packaging conveyor interruption,False,True
+2026-12-23 09:37:12,JAM-B005,JAR-0922,Running,250.0,253.84,2.62,0.0,None,True,False,True,Stopped,3.41,17.05,Packaging conveyor interruption,False,True
+2026-12-23 09:37:35,JAM-B005,JAR-0923,Running,250.0,253.3,2.49,0.0,None,True,False,True,Stopped,3.26,13.55,Packaging conveyor interruption,False,True
+2026-12-23 09:37:54,JAM-B005,JAR-0924,Running,250.0,246.65,2.51,0.0,None,True,False,True,Stopped,3.22,8.56,Packaging conveyor interruption,False,True
+2026-12-23 09:38:08,JAM-B005,JAR-0925,Running,250.0,253.0,2.42,0.0,None,True,False,True,Stopped,3.66,16.11,Packaging conveyor interruption,False,True
+2026-12-23 09:38:31,JAM-B005,JAR-0926,Running,250.0,254.01,2.51,0.0,None,True,False,True,Running,3.18,0.0,None,False,True
+2026-12-23 09:38:37,JAM-B005,JAR-0927,Running,250.0,255.62,2.86,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:38:39,JAM-B005,JAR-0928,Running,250.0,251.85,2.32,0.0,None,True,False,True,Running,3.03,0.0,None,False,True
+2026-12-23 09:38:45,JAM-B005,JAR-0929,Running,250.0,251.89,2.71,0.0,None,True,False,True,Running,3.15,0.0,None,False,True
+2026-12-23 09:38:50,JAM-B005,JAR-0930,Running,250.0,252.81,2.19,0.0,None,True,False,True,Running,3.62,0.0,None,False,True
+2026-12-23 09:38:56,JAM-B005,JAR-0931,Running,250.0,247.49,2.66,0.0,None,True,False,True,Running,3.43,0.0,None,False,True
+2026-12-23 09:39:03,JAM-B005,JAR-0932,Running,250.0,244.2,2.91,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:39:05,JAM-B005,JAR-0933,Running,250.0,253.45,2.37,0.0,None,True,False,True,Running,3.49,0.0,None,False,True
+2026-12-23 09:39:11,JAM-B005,JAR-0934,Running,250.0,256.73,2.72,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:39:14,JAM-B005,JAR-0935,Running,250.0,251.29,2.39,0.0,None,True,False,True,Running,3.43,0.0,None,False,True
+2026-12-23 09:39:20,JAM-B005,JAR-0936,Running,250.0,252.35,2.54,0.0,None,True,False,True,Running,3.21,0.0,None,False,True
+2026-12-23 09:39:26,JAM-B005,JAR-0937,Running,250.0,255.75,2.76,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:39:28,JAM-B005,JAR-0938,Running,250.0,248.82,2.57,0.0,None,True,False,True,Running,3.58,0.0,None,False,True
+2026-12-23 09:39:34,JAM-B005,JAR-0939,Running,250.0,249.33,2.64,0.0,None,True,False,True,Running,3.67,0.0,None,False,True
+2026-12-23 09:39:40,JAM-B005,JAR-0940,Running,250.0,250.96,2.2,0.0,None,True,False,True,Running,3.02,0.0,None,False,True
+2026-12-23 09:39:46,JAM-B005,JAR-0941,Running,250.0,256.19,2.55,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:39:48,JAM-B005,JAR-0942,Running,250.0,252.0,2.4,0.0,None,True,False,True,Running,3.5,0.0,None,False,True
+2026-12-23 09:39:55,JAM-B005,JAR-0943,Running,250.0,254.19,2.85,0.0,None,True,False,True,Running,3.6,0.0,None,False,True
+2026-12-23 09:40:01,JAM-B005,JAR-0944,Running,250.0,250.71,2.75,0.0,None,True,False,True,Running,3.43,0.0,None,False,True
+2026-12-23 09:40:07,JAM-B005,JAR-0945,Running,250.0,245.49,2.43,0.0,None,True,False,True,Running,3.53,0.0,None,False,True
+2026-12-23 09:40:13,JAM-B005,JAR-0946,Running,250.0,253.77,2.6,0.0,None,True,False,True,Running,3.35,0.0,Packaging quality defect,True,False
+2026-12-23 09:40:18,JAM-B005,JAR-0947,Running,250.0,249.78,2.2,0.0,None,True,False,True,Running,3.37,0.0,None,False,True
+2026-12-23 09:40:25,JAM-B005,JAR-0948,Running,250.0,248.77,2.9,0.0,None,True,False,True,Running,3.9,0.0,None,False,True
+2026-12-23 09:40:31,JAM-B005,JAR-0949,Running,250.0,256.77,2.55,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:40:34,JAM-B005,JAR-0950,Running,250.0,249.75,2.61,0.0,None,True,False,True,Running,3.42,0.0,None,False,True
+2026-12-23 09:40:40,JAM-B005,JAR-0951,Running,250.0,249.05,2.49,0.0,None,True,False,True,Running,3.71,0.0,None,False,True
+2026-12-23 09:40:46,JAM-B005,JAR-0952,Running,250.0,255.8,2.62,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:40:48,JAM-B005,JAR-0953,Running,250.0,249.0,2.32,0.0,None,True,False,True,Running,3.33,0.0,None,False,True
+2026-12-23 09:40:54,JAM-B005,JAR-0954,Running,250.0,246.85,2.26,0.0,None,True,False,True,Running,3.56,0.0,None,False,True
+2026-12-23 09:41:00,JAM-B005,JAR-0955,Running,250.0,254.47,2.66,0.0,None,True,False,True,Running,3.7,0.0,None,False,True
+2026-12-23 09:41:06,JAM-B005,JAR-0956,Running,250.0,250.02,2.31,0.0,None,True,False,True,Running,3.69,0.0,None,False,True
+2026-12-23 09:41:22,JAM-B005,JAR-0957,Stopped,250.0,252.95,2.64,9.73,Brief filling interruption,True,False,True,Running,3.27,0.0,None,False,True
+2026-12-23 09:41:28,JAM-B005,JAR-0958,Running,250.0,252.33,2.25,0.0,None,True,False,True,Running,3.34,0.0,None,False,True
+2026-12-23 09:41:33,JAM-B005,JAR-0959,Running,250.0,249.32,2.33,0.0,None,True,False,True,Running,3.58,0.0,None,False,True
+2026-12-23 09:41:40,JAM-B005,JAR-0960,Running,250.0,253.82,2.57,0.0,None,True,False,True,Running,3.02,0.0,None,False,True
+2026-12-23 09:41:45,JAM-B005,JAR-0961,Running,250.0,246.43,2.73,0.0,None,True,False,True,Running,3.25,0.0,None,False,True
+2026-12-23 09:41:51,JAM-B005,JAR-0962,Running,250.0,249.98,2.64,0.0,None,True,False,True,Running,3.58,0.0,None,False,True
+2026-12-23 09:41:57,JAM-B005,JAR-0963,Running,250.0,243.91,2.42,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:42:00,JAM-B005,JAR-0964,Running,250.0,250.61,2.78,0.0,None,True,False,True,Running,3.18,0.0,None,False,True
+2026-12-23 09:42:06,JAM-B005,JAR-0965,Running,250.0,252.17,2.42,0.0,None,True,False,True,Running,3.72,0.0,None,False,True
+2026-12-23 09:42:12,JAM-B005,JAR-0966,Running,250.0,249.39,2.65,0.0,None,True,False,True,Running,3.36,0.0,None,False,True
+2026-12-23 09:42:18,JAM-B005,JAR-0967,Running,250.0,255.61,2.7,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:42:21,JAM-B005,JAR-0968,Running,250.0,248.87,2.72,0.0,None,True,False,True,Running,3.52,0.0,None,False,True
+2026-12-23 09:42:27,JAM-B005,JAR-0969,Running,250.0,246.65,2.36,0.0,None,True,False,True,Running,3.62,0.0,None,False,True
+2026-12-23 09:42:33,JAM-B005,JAR-0970,Running,250.0,250.06,2.45,0.0,None,True,False,True,Running,3.6,0.0,None,False,True
+2026-12-23 09:42:39,JAM-B005,JAR-0971,Running,250.0,246.25,2.42,0.0,None,True,False,True,Running,3.34,0.0,None,False,True
+2026-12-23 09:42:52,JAM-B005,JAR-0972,Stopped,250.0,251.34,2.69,7.25,Brief filling interruption,True,False,True,Running,3.55,0.0,None,False,True
+2026-12-23 09:42:58,JAM-B005,JAR-0973,Running,250.0,241.54,2.46,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:43:00,JAM-B005,JAR-0974,Running,250.0,250.28,2.42,0.0,None,True,False,True,Running,3.27,0.0,None,False,True
+2026-12-23 09:43:06,JAM-B005,JAR-0975,Running,250.0,251.53,2.63,0.0,None,True,False,True,Running,3.01,0.0,None,False,True
+2026-12-23 09:43:12,JAM-B005,JAR-0976,Running,250.0,250.28,2.48,0.0,None,True,False,True,Running,3.6,0.0,None,False,True
+2026-12-23 09:43:18,JAM-B005,JAR-0977,Running,250.0,246.94,2.67,0.0,None,True,False,True,Running,3.36,0.0,None,False,True
+2026-12-23 09:43:24,JAM-B005,JAR-0978,Running,250.0,249.13,2.59,0.0,None,True,False,True,Running,3.22,0.0,None,False,True
+2026-12-23 09:43:30,JAM-B005,JAR-0979,Running,250.0,251.36,2.58,0.0,None,True,False,True,Running,3.18,0.0,None,False,True
+2026-12-23 09:43:35,JAM-B005,JAR-0980,Running,250.0,250.5,2.33,0.0,None,True,False,True,Running,3.55,0.0,None,False,True
+2026-12-23 09:43:42,JAM-B005,JAR-0981,Running,250.0,256.51,2.85,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:43:44,JAM-B005,JAR-0982,Running,250.0,246.18,2.61,0.0,None,True,False,True,Running,3.36,0.0,None,False,True
+2026-12-23 09:43:50,JAM-B005,JAR-0983,Running,250.0,250.62,2.52,0.0,None,True,False,True,Running,3.52,0.0,None,False,True
+2026-12-23 09:43:57,JAM-B005,JAR-0984,Running,250.0,259.46,2.84,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:43:59,JAM-B005,JAR-0985,Running,250.0,247.06,2.31,0.0,None,True,False,True,Running,3.74,0.0,None,False,True
+2026-12-23 09:44:05,JAM-B005,JAR-0986,Running,250.0,253.29,2.59,0.0,None,True,False,True,Running,3.01,0.0,None,False,True
+2026-12-23 09:44:11,JAM-B005,JAR-0987,Running,250.0,251.54,2.54,0.0,None,True,False,True,Running,3.19,0.0,None,False,True
+2026-12-23 09:44:17,JAM-B005,JAR-0988,Running,250.0,255.71,2.64,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:44:19,JAM-B005,JAR-0989,Running,250.0,250.6,2.45,0.0,None,True,False,True,Running,3.6,0.0,None,False,True
+2026-12-23 09:44:25,JAM-B005,JAR-0990,Running,250.0,250.65,2.56,0.0,None,True,False,True,Running,3.5,0.0,None,False,True
+2026-12-23 09:44:31,JAM-B005,JAR-0991,Running,250.0,247.28,2.52,0.0,None,True,False,True,Running,3.32,0.0,None,False,True
+2026-12-23 09:44:37,JAM-B005,JAR-0992,Running,250.0,251.44,2.66,0.0,None,True,False,True,Running,3.08,0.0,None,False,True
+2026-12-23 09:44:43,JAM-B005,JAR-0993,Running,250.0,251.78,2.59,0.0,None,True,False,True,Running,3.23,0.0,None,False,True
+2026-12-23 09:44:49,JAM-B005,JAR-0994,Running,250.0,248.52,2.69,0.0,None,True,False,True,Running,3.37,0.0,None,False,True
+2026-12-23 09:44:55,JAM-B005,JAR-0995,Running,250.0,250.72,3.01,0.0,None,True,False,True,Running,2.98,0.0,Packaging quality defect,True,False
+2026-12-23 09:45:01,JAM-B005,JAR-0996,Running,250.0,233.32,2.62,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:45:04,JAM-B005,JAR-0997,Running,250.0,242.42,2.9,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
+2026-12-23 09:45:06,JAM-B005,JAR-0998,Running,250.0,253.56,2.05,0.0,None,True,False,True,Running,2.81,0.0,None,False,True
+2026-12-23 09:45:11,JAM-B005,JAR-0999,Running,250.0,252.22,2.62,0.0,None,True,False,True,Running,2.93,0.0,None,False,True
+2026-12-23 09:45:17,JAM-B005,JAR-1000,Running,250.0,242.45,2.75,0.0,None,False,True,False,Not processed,,0.0,Not applicable,False,False
