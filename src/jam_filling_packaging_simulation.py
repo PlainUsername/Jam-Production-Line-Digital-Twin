@@ -1,11 +1,5 @@
 """
 Synthetic simulation of the filling and packaging stages of a jam production line.
-
-IMPORTANT:
-- This is an educational prototype, not a validated industrial Digital Twin.
-- All numerical settings are illustrative assumptions, not real factory measurements.
-- Use technical sources to justify the choice of variables and explain assumptions.
-- Change the assumptions only when you can explain and reference your reasoning.
 """
 
 import pandas as pd
@@ -14,7 +8,7 @@ from datetime import datetime, timedelta
 
 rng = np.random.default_rng(42)
 
-# Illustrative model assumptions (document and justify these in your report).
+# Illustrative model assumptions.
 N_BATCHES = 5
 JARS_PER_BATCH = 200
 TARGET_FILL_G = 250.0
