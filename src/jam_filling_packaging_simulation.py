@@ -1,5 +1,4 @@
 """
-Synthetic simulation of the filling and packaging stages of a jam production line.
 """
 
 import pandas as pd
